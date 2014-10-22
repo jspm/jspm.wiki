@@ -6,6 +6,7 @@ Custom endpoints can be easily created based on the following API.
 
 Please do ask questions or create suggestions to help make this documentation better.
 
+```
 CONSTRUCTOR
   new Endpoint(options, ui)
  
@@ -46,7 +47,8 @@ STATICS
 
 PROPERTIES
   remote, optional
-  -> remote URL used for jspm setmode remote and injectino
+  -> remote URL used for jspm setmode remote and injection
+```
 
 ### User-Configuration of Endpoints
 
