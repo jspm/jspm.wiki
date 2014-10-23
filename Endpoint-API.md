@@ -4,6 +4,7 @@ For example, the [Registry endpoint](https://github.com/jspm/registry-endpoint),
 
 Custom endpoints can be easily created based on the [Endpoint API](#Endpoint-API).
 
+Please do ask questions or create suggestions to help make this documentation better.
 
 # Endpoint Configuration
 
