@@ -57,7 +57,8 @@ METHODS
   -> { notfound: true } / { redirect: 'new:package' } / undefined
 
   lookup (packageName)
-  -> { notfound: true } / { versions: {...} }
+  -> { notfound: true } / { versions: { '1.2.3': 'hash value', '#branch-name': '8j3mjw8fwef7a' } }
+  Only versions that are valid semvers will be selected when doing version install ranges.
 
   download (packageName, version, hash, dir)
   -> Promise pjson
