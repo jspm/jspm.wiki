@@ -68,7 +68,8 @@ METHODS
   Allows for downloads not to block dependency tree discovery
 
   build (pjson, dir), optional
-  -> allowed to modify pjson at this point
+  -> optional array of build warnings to be saved under ".jspm.error" in the package
+  build can modify the pjson object
 
   dispose()
   sync function to clean up any tmp files / store save caches etc
