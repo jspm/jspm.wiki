@@ -1,6 +1,6 @@
-jspm delegates all specific repository operations to endpoint modules.
+jspm delegates all specific repository operations including lookups, downloads and build operations to endpoint modules.
 
-For example, the [GitHub endpoint](https://github.com/jspm/github/), or [npm endpoint](https://github.com/jspm/npm).
+For example, the [Registry endpoint](https://github.com/jspm/registry-endpoint), [GitHub endpoint](https://github.com/jspm/github/), or [npm endpoint](https://github.com/jspm/npm).
 
 Custom endpoints can be easily created based on the following API.
 
