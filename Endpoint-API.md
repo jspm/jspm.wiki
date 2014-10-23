@@ -56,42 +56,48 @@ Any other options as set by config
 ```
   parse (name)
   -> { package, path }
-```
-```
+
   locate (packageName), optional
   -> { notfound: true } / { redirect: 'new:package' } / undefined
-```
+
   lookup (packageName)
   -> { notfound: true } / { versions: { '1.2.3': 'hash value', '#branch-name': '8j3mjw8fwef7a' } }
-```
-Only versions that are valid semvers will be selected when doing version install ranges.
-```
+  Only versions that are valid semvers will be selected when doing version install ranges.
+
   download (packageName, version, hash, dir)
   -> Promise pjson
-```
+
   getPackageConfig (packageName, version, hash), optional
   -> Promise pjson, takes preference over download pjson
-```
   Allows for downloads not to block dependency tree discovery
-```
+
   build (pjson, dir), optional
   -> optional array of build warnings to be saved under ".jspm.error" in the package
   Build can modify the pjson object
-```  
-
 
   dispose()
   sync function to clean up any tmp files / store save caches etc
+```
 
-REGISTRY-SPECIFIC METHOD
+### Registry-specific Method
+
+The registry endpoint can also provide overrides for all packages for all other endpoints, as well as the locate hook which allows the registry locating.
+
+It is configured through `jspm config registry registryEndpointName`.
+
+```
   getOverride(endpoint, packageName, versionRange, override)
   -> override
+```
 
-STATICS
+### Statics
+```
   configure (config, ui), optional
   -> Promise for config
+```
 
-PROPERTIES
+### Properties
+```
   remote, optional
   -> remote URL used for jspm setmode remote and injection
 ```
