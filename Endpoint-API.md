@@ -40,36 +40,45 @@ This is stored at `~/.jspm/config` under the `endpoints.endpointName` object, wh
 
 # Endpoint API
 
+### Constructor
+
 ```
-CONSTRUCTOR
   new Endpoint(options, ui)
  
   options.timeout
   options.tmpDir
+```
 
 Any other options as set by config
 
-METHODS
+### Methods
+
+```
   parse (name)
   -> { package, path }
- 
+```
+```
   locate (packageName), optional
   -> { notfound: true } / { redirect: 'new:package' } / undefined
-
+```
   lookup (packageName)
   -> { notfound: true } / { versions: { '1.2.3': 'hash value', '#branch-name': '8j3mjw8fwef7a' } }
-  Only versions that are valid semvers will be selected when doing version install ranges.
-
+```
+Only versions that are valid semvers will be selected when doing version install ranges.
+```
   download (packageName, version, hash, dir)
   -> Promise pjson
- 
+```
   getPackageConfig (packageName, version, hash), optional
   -> Promise pjson, takes preference over download pjson
+```
   Allows for downloads not to block dependency tree discovery
-
+```
   build (pjson, dir), optional
   -> optional array of build warnings to be saved under ".jspm.error" in the package
-  build can modify the pjson object
+  Build can modify the pjson object
+```  
+
 
   dispose()
   sync function to clean up any tmp files / store save caches etc
