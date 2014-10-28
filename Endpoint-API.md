@@ -68,7 +68,7 @@ Any other options as set by config
   -> Promise pjson
 
   getPackageConfig (packageName, version, hash), optional
-  -> Promise pjson, takes preference over download pjson
+  -> Promise pjson, always takes preference over download pjson
   Allows for downloads not to block dependency tree discovery
 
   build (pjson, dir), optional
