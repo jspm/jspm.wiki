@@ -74,9 +74,6 @@ Any other options as set by config
   build (pjson, dir), optional
   -> optional array of build warnings to be saved under ".jspm.error" in the package
   Build can modify the pjson object
-
-  dispose()
-  sync function to clean up any tmp files / store save caches etc
 ```
 
 ### Registry-specific Method
