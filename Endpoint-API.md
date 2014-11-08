@@ -61,10 +61,17 @@ Any other options as set by config
   -> { notfound: true } / { redirect: 'new:package' } / undefined
 
   lookup (packageName)
-  -> { notfound: true } / { versions: { '1.2.3': 'hash value', '#branch-name': '8j3mjw8fwef7a' } }
+  -> { notfound: true }
+   / { versions: { 
+         '1.2.3': { hash: 'asdf' }, 
+         'branch-name': { hash: '8j3mjw8fwef7a', branch: true, meta: {} } 
+     } }
+  Version map object has hash as only required property.
+  Branch indicates semver matching will not be done.
+  Meta can contain other lookup data that will be returned to the download function.
   Only versions that are valid semvers will be selected when doing version install ranges.
 
-  download (packageName, version, hash, dir)
+  download (packageName, version, hash, meta, dir)
   -> Promise pjson
 
   getPackageConfig (packageName, version, hash), optional
