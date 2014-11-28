@@ -64,10 +64,10 @@ Any other options as set by config
   -> { notfound: true }
    / { versions: { 
          '1.2.3': { hash: 'asdf' }, 
-         'branch-name': { hash: '8j3mjw8fwef7a', exactOnly: true, meta: { custom: 'lookup data' } } 
+         'branch-name': { hash: '8j3mjw8fwef7a', stable: false, meta: { custom: 'lookup data' } } 
      } }
   Version map object has hash as only required property.
-  exactOnly allows versions to opt-out of semver range matching.
+  Stable set to false allows versions to opt-out of semver matching, and need exact matches only.
   meta can contain other lookup data that will be returned to the download function.
   Only versions that are valid semvers will be selected when doing version install ranges.
 
