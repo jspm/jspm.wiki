@@ -38,7 +38,7 @@ Configuration for an endpoint is provided as the options data into the endpoint 
 
 This is stored at `~/.jspm/config` under the `endpoints.endpointName` object, which can be set through the configuration function as above.
 
-# Endpoint API
+# Endpoint API Version 1.0
 
 ### Constructor
 
@@ -47,9 +47,12 @@ This is stored at `~/.jspm/config` under the `endpoints.endpointName` object, wh
  
   options.timeout
   options.tmpDir
+  options.apiVersion
 ```
 
-Any other options as set by config
+`apiVersion` is the current endpoint API version string of the form `MAJOR`.`MINOR` (patch versions are not applicable to an API since all changes are public API changes).
+
+Any other options are as set from the endpoint-specific config.
 
 ### Methods
 
