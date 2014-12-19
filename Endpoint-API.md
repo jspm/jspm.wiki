@@ -59,6 +59,8 @@ Any other options are as set from the endpoint-specific config.
 ```
   parse (name)
   -> { package, path }
+  Parses a module name into package name and path:
+  `github:components/jquery@1.2.3/some/path` -> `{ package: 'github:components/jquery@1.2.3', path: 'some/path' }`
   Can throw an error to indicate an invalid package name.
 
   locate (packageName), optional
