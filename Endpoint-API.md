@@ -112,25 +112,27 @@ This function, as well as the build, are separated from the transport implementa
 ```
 Build can modify the pjson object, which is then finally saved to `.jspm.json`
 
-### Registry-specific Method
+#### getOverride(endpoint, packageName, versionRange, override)
+
+```
+  -> override
+```
+
+**For the registry endpoint only.**
 
 The registry endpoint can also provide overrides for all packages for all other endpoints, as well as the locate hook which allows the registry locating.
 
 It is configured through `jspm config registry registryEndpointName`.
 
+#### static configure (config, ui), optional
 ```
-  getOverride(endpoint, packageName, versionRange, override)
-  -> override
-```
-
-### Statics
-```
-  configure (config, ui), optional
   -> Promise for config
 ```
 
-### Properties
+#### static remote, optional
+
+Static property
+
 ```
-  remote, optional
   -> remote URL used for jspm setmode remote and injection
 ```
