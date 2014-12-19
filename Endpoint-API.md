@@ -56,38 +56,52 @@ Any other options are as set from the endpoint-specific config.
 
 ### Methods
 
+#### parse(name)
 ```
-  parse (name)
   -> { package, path }
-  Parses a module name into package name and path:
+```
+
+Parses a module name into package name and path:
   `github:components/jquery@1.2.3/some/path` -> `{ package: 'github:components/jquery@1.2.3', path: 'some/path' }`
-  Can throw an error to indicate an invalid package name.
 
-  locate (packageName), optional
+Can throw an error to indicate an invalid package name.
+
+#### locate(packageName), optional
+
+```
   -> { notfound: true } / { redirect: 'new:package' } / undefined
+```
 
-  lookup (packageName)
+#### lookup (packageName)
+```
   -> { notfound: true }
    / { versions: { 
          '1.2.3': { hash: 'asdf' }, 
          'branch-name': { hash: '8j3mjw8fwef7a', stable: false, meta: { custom: 'lookup data' } } 
      } }
-  Version map object has hash as only required property.
-  Stable set to false allows versions to opt-out of semver matching, and need exact matches only.
-  meta can contain other lookup data that will be returned to the download function.
-  Only versions that are valid semvers will be selected when doing version install ranges.
-
-  download (packageName, version, hash, meta, dir)
-  -> Promise pjson
-
-  getPackageConfig (packageName, version, hash, meta), optional
-  -> Promise pjson, always takes preference over download pjson
-  Allows for downloads not to block dependency tree discovery
-
-  build (pjson, dir), optional
-  -> optional array of build warnings to be saved under `.jspm.error` in the package
-  Build can modify the pjson object, which is then finally saved to `.jspm.json`
 ```
+Version map object has hash as only required property.
+Stable set to false allows versions to opt-out of semver matching, and need exact matches only.
+meta can contain other lookup data that will be returned to the download function.
+Only versions that are valid semvers will be selected when doing version install ranges.
+
+#### download (packageName, version, hash, meta, dir)
+```
+  -> Promise pjson
+```
+
+#### getPackageConfig (packageName, version, hash, meta), optional
+```
+  -> Promise pjson, always takes preference over download pjson
+```
+
+Allows for downloads not to block dependency tree discovery
+
+#### build (pjson, dir), optional
+```
+  -> optional array of build warnings to be saved under `.jspm.error` in the package
+```
+Build can modify the pjson object, which is then finally saved to `.jspm.json`
 
 ### Registry-specific Method
 
