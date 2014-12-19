@@ -38,7 +38,7 @@ Configuration for an endpoint is provided as the options data into the endpoint 
 
 This is stored at `~/.jspm/config` under the `endpoints.endpointName` object, which can be set through the configuration function as above.
 
-# Endpoint API Version 1.0
+# Endpoint API Version 1.1
 
 ### Constructor
 
@@ -96,6 +96,15 @@ Only versions that are valid semvers will be selected when doing version install
 ```
 
 Allows for downloads not to block dependency tree discovery
+
+#### processPackageConfig (pjson), optional
+```
+  -> Promise pjson
+```
+
+Used to apply modification operations to the package.json file prior to build operations.
+
+This function, as well as the build, are separated from the transport implementations to enable linking workflows.
 
 #### build (pjson, dir), optional
 ```
