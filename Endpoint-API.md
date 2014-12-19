@@ -59,6 +59,7 @@ Any other options are as set from the endpoint-specific config.
 ```
   parse (name)
   -> { package, path }
+  Can throw an error to indicate an invalid package name.
 
   locate (packageName), optional
   -> { notfound: true } / { redirect: 'new:package' } / undefined
@@ -82,8 +83,8 @@ Any other options are as set from the endpoint-specific config.
   Allows for downloads not to block dependency tree discovery
 
   build (pjson, dir), optional
-  -> optional array of build warnings to be saved under ".jspm.error" in the package
-  Build can modify the pjson object
+  -> optional array of build warnings to be saved under `.jspm.error` in the package
+  Build can modify the pjson object, which is then finally saved to `.jspm.json`
 ```
 
 ### Registry-specific Method
