@@ -10,34 +10,19 @@
   cd my-project
   jspm init
 
-  Would you like jspm to prefix the jspm package.json properties under jspm? [yes]: 
-  Enter a name for the project (optional): 
-  Enter baseURL path [.]: 
-  Enter project source folder [./lib]: 
-  Enter project built folder (optional): 
-  Enter packages folder [./jspm_packages]: 
-  Enter config file path [./config.js]: 
-  Configuration file config.js doesn't exist, create it? [yes]:
-
-  ok   Verified package.json at package.json
-       Verified config file at config.js
+Package.json file does not exist, create it? [yes]: 
+Would you like jspm to prefix the jspm package.json properties under jspm? [yes]: 
+Enter a name for the project (optional): 
+Enter baseURL (public folder) path [.]: 
+Enter project code folder [./lib]: 
+Enter jspm packages folder [./jspm_packages]: 
+Enter config file path [./config.js]: 
+Configuration file config.js doesn't exist, create it? [yes]: 
   ```
   
   Sets up the package.json and configuration file.
 
-3. Create the local application folder:
-  ```
-  mkdir lib
-  jspm setmode dev
-
-  ok   Local package URL set to lib.
-  ```
-
-  This tells jspm that if we try to load `app`, or any custom name you set for your app, it will look in this folder.
-
-  If you set a custom source folder or application name, these will be used instead.
-
-4. Install any packages from the jspm Registry, GitHub or npm:
+3. Install any packages from the jspm Registry, GitHub or npm:
 
   ```
     jspm install npm:lodash-node
@@ -54,17 +39,25 @@
   
   All installs are saved into the package.json, so that the jspm_packages folder and configuration file can be entirely recreated with a single `jspm install` call with no arguments. This is ideal for version-controlled projects where third party packages aren't saved in the repo itself.
   
-  The config.js file is updated with the version information and the version is locked down.
+  The config.js file is updated with the version information and the version is locked down, this configuration file itself forming the lock, which should be added to version control.
 
-5. Write application code using the packages, in any module format you feel like (including ES6):
+5. Write application code in `lib` (or whatever code folder you set on init) including the packages, in any module format you feel like (including ES6):
   
-  lib/app.js
+  lib/bootstrap.js
   ```javascript
-    var _ = require('lodash-node/modern/objects/isEqual');
-    var $ = require('jquery');
-    var underscore = require('myname');
+    import _ from 'lodash-node/modern/objects/isEqual';
+    import $ from 'jquery';
+    import underscore from 'myname';
   
-    module.exports = 'app';
+    export function bootstrap() {
+      // bootstrap code here
+    }
+  ```
+
+  lib/main.js
+  ```javascript
+    import {bootstrap} from './bootstrap';
+    bootstrap();
   ```
 
 6. In an HTML page include the downloaded SystemJS loader along with the automatically generated configuration file (`config.js`), then load the modules:
@@ -74,17 +67,15 @@
   <script src="jspm_packages/system.js"></script>
   <script src="config.js"></script>
   <script>
-    System.import('lib/app')
-    .then(console.log.bind(console));
+    System.baseURL = '/';
+    System.import('lib/main');
   </script>
   ```
-
-  The above should display `app` in the browser console
 
 * Most npm modules should install without any additional configuration.
 * Most Github modules that are not already in the [registry](https://github.com/jspm/registry), will need some package configuration in order to work correctly with `jspm install github:my/module`.
 
-[Read about the production workflows to build a single bundle for production](#production-workflows)
+[Read about the production workflows to build a single bundle for production](https://github.com/jspm/jspm-cli/wiki/Production-Workflows)
 
 [Read the guide on configuring packages for jspm here](https://github.com/jspm/registry/wiki/Configuring-Packages-for-jspm).
 
