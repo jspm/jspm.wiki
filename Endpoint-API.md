@@ -38,7 +38,7 @@ Configuration for an endpoint is provided as the options data into the endpoint 
 
 This is stored at `~/.jspm/config` under the `endpoints.endpointName` object, which can be set through the configuration function as above.
 
-# Endpoint API Version 1.1
+# Endpoint API Version 1.2
 
 ### Constructor
 
