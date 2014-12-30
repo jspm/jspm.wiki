@@ -1,10 +1,10 @@
-1. Install jspm CLI:
+#### 1. Install jspm CLI:
 
   ```
     npm install jspm -g
   ```
 
-2. Create a project:
+#### 2. Create a project:
 
   ```
   cd my-project
@@ -22,7 +22,7 @@ Configuration file config.js doesn't exist, create it? [yes]:
   
   Sets up the package.json and configuration file.
 
-3. Install any packages from the jspm Registry, GitHub or npm:
+#### 3. Install any packages from the jspm Registry, GitHub or npm:
 
   ```
     jspm install npm:lodash-node
@@ -41,7 +41,7 @@ Configuration file config.js doesn't exist, create it? [yes]:
   
   The config.js file is updated with the version information and the version is locked down, this configuration file itself forming the lock, which should be added to version control.
 
-5. Write application code in `lib` (or whatever code folder you set on init) including the packages, in any module format you feel like (including ES6):
+#### 4. Write application code in `lib` (or whatever code folder you set on init) including the packages, in any module format you feel like (including ES6):
   
   lib/bootstrap.js
   ```javascript
@@ -60,7 +60,7 @@ Configuration file config.js doesn't exist, create it? [yes]:
     bootstrap();
   ```
 
-6. In an HTML page include the downloaded SystemJS loader along with the automatically generated configuration file (`config.js`), then load the modules:
+#### 5. In an HTML page include the downloaded SystemJS loader along with the automatically generated configuration file (`config.js`), then load the modules:
 
   ```html
   <!doctype html>
