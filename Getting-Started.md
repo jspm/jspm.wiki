@@ -68,7 +68,7 @@ Configuration file config.js doesn't exist, create it? [yes]:
   <script src="config.js"></script>
   <script>
     System.baseURL = '/';
-    // `app` is our local code name, corresponding to the `lib` folder
+    // `app` is our project name, corresponding to the local `lib` folder
     // these two properties are set in the `jspm init -p` prompts
     System.import('app/main');
   </script>
