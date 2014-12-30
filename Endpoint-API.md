@@ -111,6 +111,8 @@ This function, as well as the build, are separated from the transport implementa
   -> optional array of build warnings to be saved under `.jspm.error` in the package
 ```
 Build can modify the pjson object, which is then finally saved to `.jspm.json`
+Additional dependencies can be added to the package.json, in which case they will be downloaded after build.
+Dependencies cannot be modified or removed though.
 
 #### getOverride(endpoint, packageName, versionRange, override)
 
