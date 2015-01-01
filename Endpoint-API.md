@@ -50,9 +50,8 @@ This is stored at `~/.jspm/config` under the `endpoints.endpointName` object, wh
   options.apiVersion
 ```
 
-`apiVersion` is the current endpoint API version string of the form `MAJOR`.`MINOR` (patch versions are not applicable to an API since all changes are public API changes).
-
-Any other options are as set from the endpoint-specific config.
+* `apiVersion` is the current endpoint API version string of the form `MAJOR`.`MINOR` (patch versions are not applicable to an API since all changes are public API changes).
+* Any other options are as set from the endpoint-specific config.
 
 ### Methods
 
@@ -61,10 +60,10 @@ Any other options are as set from the endpoint-specific config.
   -> { package, path }
 ```
 
-Parses a module name into package name and path:
+* Parses a module name into package name and path:
   `github:components/jquery@1.2.3/some/path` -> `{ package: 'github:components/jquery@1.2.3', path: 'some/path' }`
 
-Can throw an error to indicate an invalid package name.
+* Can throw an error to indicate an invalid package name.
 
 #### locate(packageName), optional
 
@@ -80,10 +79,10 @@ Can throw an error to indicate an invalid package name.
          'branch-name': { hash: '8j3mjw8fwef7a', stable: false, meta: { custom: 'lookup data' } } 
      } }
 ```
-Version map object has hash as only required property.
-Stable set to false allows versions to opt-out of semver matching, and need exact matches only.
-meta can contain other lookup data that will be returned to the download function.
-Only versions that are valid semvers will be selected when doing version install ranges.
+* Version map object has hash as only required property.
+* Stable set to false allows versions to opt-out of semver matching, and need exact matches only.
+* meta can contain other lookup data that will be returned to the download function.
+* Only versions that are valid semvers will be selected when doing version install ranges.
 
 #### download (packageName, version, hash, meta, dir)
 ```
@@ -94,25 +93,23 @@ Only versions that are valid semvers will be selected when doing version install
 ```
   -> Promise pjson, always takes preference over download pjson
 ```
-
-Allows for downloads not to block dependency tree discovery
+* Allows for downloads not to block dependency tree discovery
 
 #### processPackageConfig (pjson), optional
 ```
   -> Promise pjson
 ```
 
-Used to apply modification operations to the package.json file prior to build operations.
-
-This function, as well as the build, are separated from the transport implementations to enable linking workflows.
+* Used to apply modification operations to the package.json file prior to build operations.
+* This function, as well as the build, are separated from the transport implementations to enable linking workflows.
 
 #### build (pjson, dir), optional
 ```
   -> optional array of build warnings to be saved under `.jspm.error` in the package
 ```
-Build can modify the pjson object, which is then finally saved to `.jspm.json`
-Additional dependencies can be added to the package.json, in which case they will be downloaded after build.
-Dependencies cannot be modified or removed though.
+* Build can modify the pjson object, which is then finally saved to `.jspm.json`
+* Additional dependencies can be added to the package.json, in which case they will be downloaded after build.
+* Dependencies cannot be modified or removed though.
 
 #### getOverride(endpoint, packageName, versionRange, override)
 
@@ -120,11 +117,9 @@ Dependencies cannot be modified or removed though.
   -> override
 ```
 
-**For the registry endpoint only.**
-
-The registry endpoint can also provide overrides for all packages for all other endpoints, as well as the locate hook which allows the registry locating.
-
-It is configured through `jspm config registry registryEndpointName`.
+* **For the registry endpoint only.**
+* The registry endpoint can also provide overrides for all packages for all other endpoints, as well as the locate hook which allows the registry locating.
+* It is configured through `jspm config registry registryEndpointName`.
 
 #### static configure (config, ui), optional
 ```
