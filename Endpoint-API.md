@@ -127,9 +127,7 @@ This is stored at `~/.jspm/config` under the `endpoints.endpointName` object, wh
 ```
 
 #### static remote, optional
-
-Static property
-
 ```
   -> remote URL used for jspm setmode remote and injection
 ```
+* Static property
