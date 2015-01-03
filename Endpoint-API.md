@@ -102,6 +102,7 @@ This is stored at `~/.jspm/config` under the `endpoints.endpointName` object, wh
 
 * Used to apply modification operations to the package.json file prior to build operations.
 * This function, as well as the build, are separated from the transport implementations to enable linking workflows.
+* Package.json provided already has overrides added, and the `jspm` property applied as an override.
 
 #### build (pjson, dir), optional
 ```
