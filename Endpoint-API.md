@@ -89,6 +89,9 @@ This is stored at `~/.jspm/config` under the `endpoints.endpointName` object, wh
   -> Promise pjson
 ```
 
+* Downloads into `dir`
+* Only needs to return the package.json object if no `getPackageConfig` hook is provided.
+
 #### getPackageConfig (packageName, version, hash, meta), optional
 ```
   -> Promise pjson, always takes preference over download pjson
