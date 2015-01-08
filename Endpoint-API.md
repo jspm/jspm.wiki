@@ -48,9 +48,11 @@ This is stored at `~/.jspm/config` under the `endpoints.endpointName` object, wh
   options.timeout
   options.tmpDir
   options.apiVersion
+  options.versionString
 ```
 
 * `apiVersion` is the current endpoint API version string of the form `MAJOR`.`MINOR` (patch versions are not applicable to an API since all changes are public API changes).
+* `versionString` represents the minor and major version of the endpoint, which is used in the caching hash of packages. This can be altered and written to the instance allowing for custom endpoint cache invalidation - `this.versionString = options.versionString + '.53'`.
 * Any other options are as set from the endpoint-specific config.
 
 ### Methods
