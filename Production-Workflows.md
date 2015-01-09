@@ -66,7 +66,18 @@ You can also use arithmetic bundle:
 
 This command will make main-bundle.js file with app/main and app/core module excluded.
 
-### 2. Creating a Dependency Cache
+### 2. Creating a self-executing bundle
+
+To create an output distributable script file that can be used entirely on its own independent of SystemJS and jspm, we can use `bundle-sfx`.
+
+```
+  jspm bundle-sfx app/main app.js
+```
+
+`app.js` contains a micro-loader implementation (1.4KB gzipped), converts all module formats into ES5 (including compiling ES6), and
+maintaining bindings and circular references as with normal bundles.
+
+### 3. Creating a Dependency Cache
 
 The jspm CDN uses SPDY, optimal cache headers, and minified files, making this workflow suitable for production use.
 
@@ -83,14 +94,3 @@ can be fetched in parallel.
 The above will trace the full tree for `app/main` and inject it into the `config.js` **depCache**.
 
 Now any imports will load the full tree in parallel, reducing the latency delay to one round trip.
-
-### 3. Creating a self-executing bundle
-
-To create an output distributable script file that can be used entirely on its own independent of SystemJS and jspm, we can use `bundle-sfx`.
-
-```
-  jspm bundle-sfx app/main app.js
-```
-
-`app.js` contains a micro-loader implementation (1.4KB gzipped), converts all module formats into ES5 (including compiling ES6), and
-maintaining bindings and circular references as with normal bundles.
