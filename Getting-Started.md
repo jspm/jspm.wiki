@@ -21,6 +21,7 @@ Configuration file config.js doesn't exist, create it? [yes]:
   ```
   
   Sets up the package.json and configuration file.
+  Note `jspm init` happens automatically if you try installing into an empty project too.
 
 #### 3. Install any packages from the jspm Registry, GitHub or npm:
 
