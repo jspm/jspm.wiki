@@ -3,7 +3,7 @@ There are two main workflows for production:
 2. Cache the dependency tree for flat multiplexing via SPDY / HTTP2.
 3. Create a self-executing bundle
 
-### 1. Creating a Bundle
+### Creating a Bundle
 
 ```
   jspm bundle app/main build.js
@@ -66,7 +66,7 @@ You can also use arithmetic bundle:
 
 This command will make main-bundle.js file with app/main and app/core module excluded.
 
-### 2. Creating a self-executing bundle
+### Creating a self-executing bundle
 
 To create an output distributable script file that can be used entirely on its own independent of SystemJS and jspm, we can use `bundle-sfx`.
 
@@ -77,7 +77,7 @@ To create an output distributable script file that can be used entirely on its o
 `app.js` contains a micro-loader implementation (1.4KB gzipped), converts all module formats into ES5 (including compiling ES6), and
 maintaining bindings and circular references as with normal bundles.
 
-### 3. Creating a Dependency Cache
+### Creating a Dependency Cache
 
 The jspm CDN uses SPDY, optimal cache headers, and minified files, making this workflow suitable for production use.
 
