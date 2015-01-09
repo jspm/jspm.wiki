@@ -1,13 +1,13 @@
-# Endpoints
-
-* [jspm-git](https://github.com/Orbs/jspm-git) - Generic endpoint for Git repositories
-
-# Plugins
+## Plugins
 
 A list of community plugins is maintained at https://github.com/systemjs/systemjs#plugins.
 
 The list of plugins that can be installed is also maintained at the top of the registry file - https://github.com/jspm/registry/blob/master/registry.json#L2.
 
-# Test Integration
+## Test Integration
 
 * [Karma-jspm](https://github.com/Workiva/karma-jspm) - Karma support for jspm
+
+## Endpoints
+
+* [jspm-git](https://github.com/Orbs/jspm-git) - Generic endpoint for Git repositories
