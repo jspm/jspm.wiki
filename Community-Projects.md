@@ -1,7 +1,7 @@
 ## Starter Projects
 
-* [Yeoman Generator](https://github.com/djindjic/generator-jspm-lib)
 * [React Starter Repo](https://github.com/tinkertrain/jspm-react)
+* [Yeoman Generator](https://github.com/djindjic/generator-jspm-lib)
 
 ## Test Integration
 
