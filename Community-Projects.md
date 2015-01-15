@@ -1,8 +1,7 @@
-## Plugins
+## Starter Projects
 
-A list of community plugins is maintained at https://github.com/systemjs/systemjs#plugins.
-
-The list of plugins that can be installed is also maintained at the top of the registry file - https://github.com/jspm/registry/blob/master/registry.json#L2.
+* [Yeoman Generator](https://github.com/djindjic/generator-jspm-lib)
+* [React Starter Repo](https://github.com/tinkertrain/jspm-react)
 
 ## Test Integration
 
@@ -11,3 +10,9 @@ The list of plugins that can be installed is also maintained at the top of the r
 ## Endpoints
 
 * [jspm-git](https://github.com/Orbs/jspm-git) - Generic endpoint for Git repositories
+
+## Plugins
+
+A list of community plugins is maintained at https://github.com/systemjs/systemjs#plugins.
+
+The list of plugins that can be installed is also maintained at the top of the registry file - https://github.com/jspm/registry/blob/master/registry.json#L2.
