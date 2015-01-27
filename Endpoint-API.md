@@ -70,12 +70,12 @@ This is stored at `~/.jspm/config` under the `endpoints.endpointName` object, wh
 #### locate(packageName), optional
 
 ```
-  -> { notfound: true } / { redirect: 'new:package' } / undefined
+  -> Promise { notfound: true } / { redirect: 'new:package' } / undefined
 ```
 
 #### lookup (packageName)
 ```
-  -> { notfound: true }
+  -> Promise { notfound: true }
    / { versions: { 
          '1.2.3': { hash: 'asdf' }, 
          'branch-name': { hash: '8j3mjw8fwef7a', stable: false, meta: { custom: 'lookup data' } } 
