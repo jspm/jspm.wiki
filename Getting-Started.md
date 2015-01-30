@@ -30,7 +30,7 @@ It is possible to run through the above prompts again at any time with `jspm ini
 
 For a project that has a public folder, this should be set as the `baseURL` above.
 
-> You can choose between Traceur or 6to5 for ES6 transpiling. Change this option at any time with `jspm init -p` or `jspm dl-loader --6to5`.
+> You can choose between Traceur or 6to5 for ES6 transpiling. Change this option at any time with `jspm init -p` or `jspm dl-loader --6to5`. Custom transpilation options can be set through `to5Options` or `traceurOptions` in the configuration file.
 
 #### 3. Install any packages from the jspm Registry, GitHub or npm:
 
