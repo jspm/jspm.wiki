@@ -59,3 +59,15 @@ If you want to make changes and have them take effect without the need to push t
 ```
 
 Now when you install or update a module your private registry will be used instead of the public registry.
+
+### GitHub enterprise support
+
+It is possible to create a GitHub enterprise support with:
+
+```
+  jspm endpoint create mycompany jspm-github
+Are you setting up a GitHub Enterprise endpoint? [yes]: 
+Enter the hostname of your GitHub Enterprise server: mycompany.com
+Would you like to set up your GitHub credentials? [yes]: 
+...
+```
