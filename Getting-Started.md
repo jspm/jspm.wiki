@@ -18,7 +18,7 @@ Enter project code folder [./lib]:
 Enter jspm packages folder [./jspm_packages]: 
 Enter config file path [./config.js]: 
 Configuration file config.js doesn't exist, create it? [yes]: 
-Which ES6 parser would you like to use, Traceur or 6to5? [traceur]:
+Which ES6 transpiler would you like to use, Traceur or 6to5? [traceur]:
   ```
 
   Sets up the package.json and configuration file.
