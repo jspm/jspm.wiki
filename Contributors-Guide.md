@@ -1,8 +1,6 @@
 Help with the jspm project is incredibly welcome.
 
-The biggest help is to share bug reports and publish the overrides you use for common libraries, making the project easier for those who follow behind you.
-
-Ideas and feedback are always welcome too. Do be mindful to post the right topic in the right place:
+Do be mindful to post the right topic in the right place:
 
 * Issue queues are for bugs and project feature implementation details only.
 * Please post open questions,  and support requests to the Google Group or chat room.
