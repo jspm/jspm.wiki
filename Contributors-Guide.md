@@ -3,12 +3,12 @@
 The `contributions welcome` label is used on all issues no currently assigned to anyone in jspm and related projects.
 
 Quick links to these issues are:
-* [ES6 Module Loader](https://github.com/ModuleLoader/es6-module-loader/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
-* [SystemJS](https://github.com/systemjs/systemjs/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
-* [SystemJS Builder](https://github.com/systemjs/builder/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
 * [jspm](https://github.com/jspm/jspm-cli/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
 * [jspm-npm](https://github.com/jspm/npm/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
 * [jspm-github](https://github.com/jspm/github/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
+* [SystemJS Builder](https://github.com/systemjs/builder/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
+* [SystemJS](https://github.com/systemjs/systemjs/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
+* [ES6 Module Loader](https://github.com/ModuleLoader/es6-module-loader/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
 
 ### Configuring jspm for Development
 
