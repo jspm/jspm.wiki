@@ -29,7 +29,7 @@ Which ES6 transpiler would you like to use, Traceur or 6to5? [traceur]:
   Sets up the package.json and configuration file.
   Note `jspm init` happens automatically if you try installing into an empty project too.
 
-* **Project name**: When loading your own code, this will be the name we load from - `System.import('myapp/main')`. _Defaults to app - `System.import('app/main')`_.
+* **Project package name**: When loading your own code, this will be the name we load from - `System.import('myapp/main')`. _Defaults to app - `System.import('app/main')`_.
 * **baseURL**: This should be set to the public folder where your server will serve from, relative to the package.json file. _Defaults to the package.json folder itself._
 * **Project code folder**: The folder where you will write your code. It should be within the baseURL.
 * **jspm packages folder**: The folder where jspm will install external dependencies.
