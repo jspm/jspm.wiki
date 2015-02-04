@@ -1,3 +1,17 @@
+Help with the jspm project is incredibly welcome.
+
+The biggest help is to share bug reports and publish the overrides you use for common libraries, making the project easier for those who follow behind you.
+
+Ideas and feedback are always welcome too. Do be mindful to post the right topic in the right place:
+
+* Issue queues are for bugs and project feature implementation details only.
+* Please post open questions,  and support requests to the Google Group or chat room.
+* Help configuring libraries for jspm is provided at the [registry repo issue queue](https://github.com/jspm/registry/issues).
+
+Assistance with the above channels, or sharing knowledge about the project in general is a massive contribution in itself.
+
+Feel free to link any posts, articles, frameworks or utility libraries that you write in the [Community Projects page](https://github.com/jspm/jspm-cli/wiki/Community-Projects).
+
 ### Issue Seeking Contributions
 
 The `contributions welcome` label is used on all issues no currently assigned to anyone in jspm and related projects.
