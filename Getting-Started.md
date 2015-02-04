@@ -96,8 +96,13 @@ In an HTML page include the automatically downloaded SystemJS loader along with 
 
 ### 6. Bundle for production
 
-1. Use `jspm bundle app/main --inject` to bundle into a single `build.js` file.
-2. Use `jspm bundle-sfx app/main` to create a bundle that can be used independently of `config.js` and `system.js`.
+```
+  jspm bundle app/main --inject
+```
+
+Refresh the browser, and see the entire app loaded from a single bundle file.
+
+Alternatively, use `jspm bundle-sfx app/main` to create a bundle script that can be used on its own with a `&lt;script>` tag independent of `config.js` and `system.js`.
 
 ### Next Steps
 
