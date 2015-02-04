@@ -10,7 +10,7 @@ Assistance with the above channels, or sharing knowledge about the project in ge
 
 Feel free to link any posts, articles, frameworks or utility libraries that you write in the [Community Projects page](https://github.com/jspm/jspm-cli/wiki/Community-Projects).
 
-### Issue Seeking Contributions
+### Issues Seeking Contributions
 
 The `contributions welcome` label is used on all issues no currently assigned to anyone in jspm and related projects.
 
