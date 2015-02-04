@@ -12,7 +12,7 @@
 
 Package.json file does not exist, create it? [yes]: 
 Would you like jspm to prefix the jspm package.json properties under jspm? [yes]: 
-Enter a name for the project (optional): 
+Enter the package name for the project: 
 Enter server baseURL (public folder path) [.]: 
 Enter project code folder [./lib]: 
 Enter jspm packages folder [./jspm_packages]: 
