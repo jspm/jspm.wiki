@@ -102,7 +102,7 @@ In an HTML page include the automatically downloaded SystemJS loader along with 
 
 Refresh the browser, and see the entire app loaded from a single bundle file.
 
-Alternatively, use `jspm bundle-sfx app/main` to create a bundle script that can be used on its own with a `&lt;script>` tag independent of `config.js` and `system.js`.
+Alternatively, use `jspm bundle-sfx app/main` to create a bundle script that can be used on its own with a `<script>` tag independent of `config.js` and `system.js`.
 
 ### Next Steps
 
