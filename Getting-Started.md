@@ -1,10 +1,10 @@
-#### 1. Install jspm CLI:
+### 1. Install jspm CLI:
 
   ```
     npm install jspm -g
   ```
 
-#### 2. Create a project:
+### 2. Create a project:
 
   ```
   cd my-project
@@ -13,26 +13,35 @@
 Package.json file does not exist, create it? [yes]: 
 Would you like jspm to prefix the jspm package.json properties under jspm? [yes]: 
 Enter a name for the project (optional): 
-Enter baseURL (public folder) path [.]: 
+Enter server baseURL (public folder path) [.]: 
 Enter project code folder [./lib]: 
 Enter jspm packages folder [./jspm_packages]: 
 Enter config file path [./config.js]: 
 Configuration file config.js doesn't exist, create it? [yes]: 
+ok   The app/* path has been set to lib/*.js.
+     To alter this path, set the directories.lib in the package.json or run jspm init -p to set the code folder.
+
+
+Enter client baseURL (public folder URL) [/]: 
 Which ES6 transpiler would you like to use, Traceur or 6to5? [traceur]:
-  ```
+```
 
   Sets up the package.json and configuration file.
   Note `jspm init` happens automatically if you try installing into an empty project too.
+
+* **Project name**: When loading your own code, this will be the name we load from - `System.import('myapp/main')`. _Defaults to app - `System.import('app/main')`_.
+* **baseURL**: This should be set to the public folder where your server will serve from, relative to the package.json file. _Defaults to the package.json folder itself._
+* **Project code folder**: The folder where you will write your code. It should be within the baseURL.
+* **jspm packages folder**: The folder where jspm will install external dependencies.
+* **Config file path**: The jspm config file for your application. Should be within the baseURL and checked in to version control.
+* **Client baseURL**: The URL from the browser where the public folder is hosted.
+* **Transpiler**: Change this option at any time with `jspm dl-loader --6to5`. Custom transpilation options can also be set through `to5Options` or `traceurOptions` in the jspm config file.
 
 If you ever need to reset any of these properties, you can modify the package.json, which will update the configuration when you next run `jspm install` or `jspm init` to refresh.
 
 It is possible to run through the above prompts again at any time with `jspm init -p`.
 
-For a project that has a public folder, this should be set as the `baseURL` above.
-
-> You can choose between Traceur or 6to5 for ES6 transpiling. Change this option at any time with `jspm init -p` or `jspm dl-loader --6to5`. Custom transpilation options can be set through `to5Options` or `traceurOptions` in the configuration file.
-
-#### 3. Install any packages from the jspm Registry, GitHub or npm:
+### 3. Install any packages from the jspm Registry, GitHub or npm:
 
   ```
     jspm install npm:lodash-node
@@ -51,7 +60,9 @@ For a project that has a public folder, this should be set as the `baseURL` abov
   
   The config.js file is updated with the version information and the version is locked down, this configuration file itself forming the lock, which should be added to version control.
 
-#### 4. Write application code in `lib` (or whatever code folder you set on init) including the packages, in any module format you feel like (including ES6):
+### 4. Write application code
+
+We can now write into our `lib` folder code that loads our dependencies, in any module format (including ES6):
   
   lib/bootstrap.js
   ```javascript
@@ -70,25 +81,28 @@ For a project that has a public folder, this should be set as the `baseURL` abov
     bootstrap();
   ```
 
-#### 5. In an HTML page include the downloaded SystemJS loader along with the automatically generated configuration file (`config.js`), then load the modules:
+### 5. Run the code
+
+In an HTML page include the automatically downloaded SystemJS loader along with the config file, then import our application main entry point:
 
   ```html
   <!doctype html>
   <script src="jspm_packages/system.js"></script>
   <script src="config.js"></script>
   <script>
-    System.baseURL = '/';
-    // `app` is our project name, corresponding to the local `lib` folder
-    // these two properties are set in the `jspm init -p` prompts
     System.import('app/main');
   </script>
   ```
 
-* Most npm modules should install without any additional configuration.
-* Most Github modules that are not already in the [registry](https://github.com/jspm/registry), will need some package configuration in order to work correctly with `jspm install github:my/module`.
+### 6. Bundle for production
 
-[Read about the production workflows to build a single bundle for production](https://github.com/jspm/jspm-cli/wiki/Production-Workflows)
+1. Use `jspm bundle app/main --inject` to bundle into a single `build.js` file.
+2. Use `jspm bundle-sfx app/main` to create a bundle that can be used independently of `config.js` and `system.js`.
+
+### Next Steps
+
+[Read about the production workflows](https://github.com/jspm/jspm-cli/wiki/Production-Workflows)
 
 [Read the guide on configuring packages for jspm here](https://github.com/jspm/registry/wiki/Configuring-Packages-for-jspm).
 
-_If you are having any trouble configuring a package for jspm, please just post an issue and we'll help get it configured._
+_If you are having any trouble configuring a package for jspm, please just [post an issue to the registry](https://github.com/jspm/registry/) and we'll help get it configured._
