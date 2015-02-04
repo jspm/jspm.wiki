@@ -106,7 +106,7 @@ Alternatively, use `jspm bundle-sfx app/main` to create a bundle script that can
 
 ### Next Steps
 
-[Read about the production workflows](https://github.com/jspm/jspm-cli/wiki/Production-Workflows)
+[Read more about the production workflows](https://github.com/jspm/jspm-cli/wiki/Production-Workflows)
 
 [Read the guide on configuring packages for jspm here](https://github.com/jspm/registry/wiki/Configuring-Packages-for-jspm).
 
