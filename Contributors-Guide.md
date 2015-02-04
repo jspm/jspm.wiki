@@ -12,7 +12,7 @@ Feel free to link any posts, articles, frameworks or utility libraries that you 
 
 ### Issues Seeking Contributions
 
-The `contributions welcome` label is used on all issues no currently assigned to anyone in jspm and related projects.
+The `contributions welcome` label is used on all issues not currently assigned to anyone in jspm and related projects.
 
 Quick links to these issues are:
 * [jspm](https://github.com/jspm/jspm-cli/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
