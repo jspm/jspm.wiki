@@ -2,7 +2,7 @@ Help with the jspm project is incredibly welcome.
 
 Do be mindful to post the right topic in the right place:
 
-* Issue queues are for bugs and project feature implementation details only.
+* Issue queues are for bugs, documentation issues and project feature implementation details only.
 * Please post open questions,  and support requests to the Google Group or chat room.
 * Help configuring libraries for jspm is provided at the [registry repo issue queue](https://github.com/jspm/registry/issues).
 
