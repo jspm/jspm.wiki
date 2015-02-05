@@ -104,6 +104,8 @@ Refresh the browser, and see the entire app loaded from a single bundle file.
 
 Alternatively, use `jspm bundle-sfx app/main` to create a bundle script that can be used on its own with a `<script>` tag independent of `config.js` and `system.js`.
 
+> Note we bundle `app/main` instead of `lib/main` so that the bundle is named correctly for jspm.
+
 ### Next Steps
 
 [Read more about the production workflows](https://github.com/jspm/jspm-cli/wiki/Production-Workflows)
