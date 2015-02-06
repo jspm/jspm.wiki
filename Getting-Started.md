@@ -94,6 +94,10 @@ In an HTML page include the automatically downloaded SystemJS loader along with 
   </script>
   ```
 
+Run a local server and view the page, or run the browser with the [file access from files flag](https://github.com/systemjs/systemjs/wiki/Basic-Use#file-access-from-files) and open the HTML page directly.
+
+> Note if using the file access from files flag, you will need to set the `config.js` baseURL to `.` so that packages are loaded relative to the HTML page itself.
+
 ### 6. Bundle for production
 
 ```
