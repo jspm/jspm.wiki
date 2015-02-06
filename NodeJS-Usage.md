@@ -6,7 +6,8 @@ jspm is primarily a browser package manager, but there are massive benefits to e
 
 ```
   jspm install fs
-  echo "import fs from 'fs';console.log(fs.readFileSync('package.json')+'');" > test.js
+  echo "import fs from 'fs';\
+    console.log(fs.readFileSync('package.json')+'');" > test.js
   jspm run test
 ```
 
