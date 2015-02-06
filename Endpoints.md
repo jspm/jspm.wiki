@@ -1,3 +1,8 @@
+* [Customizing Endpoints](#customizing-endpoints)
+* [Creating new Endpoints](#creating-new-endpoints)
+* [Auto-configuring Endpoints](#auto-configuring-endpoints)
+* [Creating a private registry](#creating-a-private-registry)
+
 ### Customizing Endpoints
 
 All endpoints have configuration options for setting their server URIs, auth credentials and settings.
@@ -69,6 +74,31 @@ Are you setting up a GitHub Enterprise endpoint? [yes]:
 Enter the hostname of your GitHub Enterprise server: mycompany.com
 Would you like to set up your GitHub credentials? [yes]: 
 ```
+
+### Auto-configuring Endpoints
+
+When running on automated testing servers or for setting up other developers quickly with an endpoint environment, it is useful to have a single script that can be run to automate endpoint configuration.
+
+The `jspm endpoint export` command will export the list of commands needed to recreate exactly that endpoint through configuration calls to jspm:
+
+```
+  jspm endpoint export github
+jspm config endpoints.github.remote https://github.jspm.io
+jspm config endpoints.github.auth AUTH_TOKEN
+jspm config endpoints.github.maxRepoSize 100
+jspm config endpoints.github.handler jspm-github
+```
+> Note that the AUTH_TOKEN above is not encrypted, and is simply a private Base64 encoding of your credentials.
+
+These commands can then be run to easily regenerate the endpoint configuration.
+
+For npm, you may wish to automate the loading of config from npmrc. This can be done with a `-y` flag script:
+
+```
+  jspm endpoint config npm -y
+```
+
+Which will just respond with defaults to all questions asked during endpoint install.
 
 ### Creating a Private Registry
 
