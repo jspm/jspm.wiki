@@ -1,8 +1,3 @@
-* [Customizing Endpoints](#customizing-endpoints)
-* [Creating new Endpoints](#creating-new-endpoints)
-* [Creating a Private Registry](#creating-a-private-registry)
-* [Creating a Custom Endpoint](#creating-a-custom-endpoint)
-
 ### Customizing Endpoints
 
 All endpoints have configuration options for setting their server URIs, auth credentials and settings.
