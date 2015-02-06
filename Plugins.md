@@ -8,6 +8,8 @@ Plugins can be installed by name:
   jspm install css
 ```
 
+> Plugins should always be declared as dependencies of the package they are used in - they are contextual modules just like any other dependency.
+
 To use a plugin, add a `!` to the end of a require:
 
 ```javascript
