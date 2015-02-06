@@ -31,7 +31,7 @@ Perform normalization of a module name within the jspm project.
 
 Installs the given package or packages.
 
-```
+```javascript
 // jspm install jquery
 jspm.install('jquery')
 
