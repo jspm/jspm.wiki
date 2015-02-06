@@ -1,7 +1,7 @@
-There are two main workflows for production:
+There are three main workflows for production:
 1. Compile into a bundle.
-2. Cache the dependency tree for flat multiplexing via SPDY / HTTP2.
-3. Create a self-executing bundle
+2. Create a self-executing bundle
+3. Cache the dependency tree for flat multiplexing via SPDY / HTTP2.
 
 ### Creating a Bundle
 
@@ -23,7 +23,7 @@ We can then load this with a script tag in the page:
   </script>
 ```
 
-Note that bundles also support compiling ES6 code. To try out a demonstration of this, [clone the ES6 demo repo here](https://github.com/jspm/demo-es6).
+Note that bundles also support compiling ES6 code.
 
 #### Creating a bundle with arithmetic
 
@@ -56,7 +56,7 @@ bundles section in modified config.js
   }
 ...
 ```
-As soon as one of these modules is requested, the bundle is loaded dynamically.
+As soon as one of these modules is requested, the request is intercepted and the bundle is loaded dynamically first, before continuing with the module load.
 
 You can also use arithmetic bundle:
 
@@ -68,7 +68,7 @@ This command will make main-bundle.js file with app/main and app/core module exc
 
 ### Creating a self-executing bundle
 
-To create an output distributable script file that can be used entirely on its own independent of SystemJS and jspm, we can use `bundle-sfx`.
+To create an output distributable script file that can be included entirely on its own independent of SystemJS and jspm, we can use `bundle-sfx`.
 
 ```
   jspm bundle-sfx app/main app.js
