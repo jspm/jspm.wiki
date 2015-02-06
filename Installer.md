@@ -1,66 +1,189 @@
-### Installing from the jspm Registry
+### Install Variations
+
+#### Naming
+
+Install aliases from the [jspm registry](https://github.com/jspm/registry/blob/master/registry.json):
 
 ```
   jspm install jquery
 ```
 
-Automatically downloads and sets the configuration map for the loader.
-
 This is equivalent to writing:
+
+```
+  jspm install jquery=github:components/jquery
+```
+
+Or even:
 
 ```
   jspm install github:components/jquery
 ```
 
-The [jspm registry](https://github.com/jspm/registry) just provides a mapping from a name into an endpoint package name.
+Since the alias `jquery` is automatically generated in the above from the package name.
 
-### Switching to CDN package sources
-
-The npm and Github endpoints are both served by CDN, which is automatically configured in jspm.
-
-We can switch the CDN version with a single command:
+Multiple installs can be performed by separating installs with a space:
 
 ```
-  jspm setmode remote
+  jspm install jquery bootstrap
 ```
 
-This updates the configuration to now load all the packages from the CDN directly instead of the `jspm_packages` folder. The app will still behave identically, but we retain the version-lock configuration.
-
-Revert back to the local files with:
+Install from npm:
 
 ```
-  jspm setmode local
+  jspm install npm:immstruct
 ```
 
-### jspm inject
+installs `immstruct`.
 
-If using the CDN version, use `jspm inject` instead of `jspm install`. This will inject the configuration into `config.js` without
-downloading the repo to `jspm_packages`, making it a quicker install.
+When installing from npm, various build operations are applied to convert Node-style requires into jspm-compatible requires. Sometimes this will break, in which case [please post an issue](https://github.com/jspm/npm/issues).
+
+[Read more about configuring installed packages for jspm here](https://github.com/jspm/registry/wiki/Configuring-Packages-for-jspm).
+
+#### Versioning
+
+Install exact versions of packages by specifying the version in the install command:
 
 ```
-  jspm inject jquery
-
-     Updating registry cache...
-     Looking up github:components/jquery
-ok   Injected jquery as github:components/jquery@^2.1.1 (2.1.1)
-
-ok   Install complete
+  jspm install jquery@2.1.0
 ```
 
-Inject locks down exact versions allowing for a stable development environment.
+This can equally be written:
 
-### Update Installed Packages
+```
+  jspm install jquery=2.1.0
+```
+
+Any version tag or branch can be installed this way for GitHub and npm. Commit-based installs are not supported for the GitHub endpoint currently.
+
+Install a version range with - 
+
+[Semver compatibility range](https://github.com/npm/node-semver#caret-ranges-123-025-004):
+
+```
+  jspm install jquery@^2.1.0
+```
+
+[Tilde compatibility range](https://github.com/npm/node-semver#tilde-ranges-123-12-1):
+
+```
+  jspm install jquery@~2.1.0
+```
+
+Arbitrary ranges `x`, `x.y`:
+
+```
+  jspm install jquery@2
+```
+
+These are the only allowed forms. A literal `x` in ranges and arbitrary version ranges (`>`) are not supported by jspm.
+
+### Version Lock
+
+All install ranges are saved in the `package.json` file, with the exact version solution saved in to `config.js`. Both of these files should be checked into version control.
+
+To reproduce an install of the `package.json` to the exact version ranges in the `config.js` file, use `jspm install` with no arguments:
+
+```
+  jspm install
+```
+
+### Update Packages
+
+To update all installed packages within their version ranges use:
 
 ```
   jspm update
 ```
 
-All packages will be checked, and versions upgraded where necessary.
+To update a specific package only:
 
-### Command Options
+```
+  jspm update jquery
+```
 
-Use `-y` or `--yes` with any command to use the defaults for all prompts.
+### Resolution Algorithm
 
-Use `-f` or `--force` with the install command to overwrite and redownload all dependencies.
+jspm's version resolution algorithm considers every installation process as a tree operation on an existing install tree being merged with a new install tree.
+
+When doing a new install the primary dependency being installed (the dependency stored in the package.json) is always installed to its latest version. Any other forks in the existing are always tested for upgrades to this version if possible. This is done to ensure that the code you develop is using dependency versions free of bugs. There is no back-tracking constraint-solving here because ironing out bugs is the primary requirement.
+
+Back-tracking does still come into play when looking at sub-dependencies, which are allowed to back-track to minimize forks. If a published package bug fix had needed to push out a bug fix patch for a dependency, it should have bumped its dependency range, so it is assumed that sub-dependencies can be pushed back to their lowest versions so far as is needed within constraint solving.
+
+In this way, these resolution solutions are all handled greedily on a case-by-case basis within these trees by the install algorithm.
+
+For further interest, the code for the resolution algorithm can be found in .
+
+### Inspecting Dependencies
+
+To inspect all installed dependencies use `jspm inspect`:
+
+```
+  jspm inspect
+  Installed Versions
+
+        github:components/jquery 2.1.3
+         github:jspm/nodelibs-fs 0.1.1
+    github:jspm/nodelibs-process 0.1.1
+       github:jspm/nodelibs-util 0.1.0
+     github:systemjs/plugin-json 0.1.0
+               npm:eventemitter3 0.1.6
+                   npm:immstruct 1.3.1
+                   npm:immutable 3.6.2
+                    npm:inherits 2.0.1
+                     npm:process 0.10.0
+                        npm:util 0.10.3
+     
+  To inspect individual package constraints, use jspm inspect endpoint:name.
+```
+
+You can inspect just forks with `jspm inspect --forks` or `jspm inspect -f`
+
+To see the install constraints for a given dependency use `jspm inspect endpoint:name`:
+
+```
+  jspm inspect npm:util
+     
+  Installed versions of npm:util
+     
+    github:jspm/nodelibs-util@0.1.0
+      util 0.10.3 (^0.10.3)
+```
+
+This shows us all parent dependencies, and the version range they have installed the sub-dependency to.
+
+### Resolving Conflicts
+
+It is fine to change dependency versions of dependencies within the `config.js` file manually to alter resolutions.
+
+If there is a scenario where you want all versions of a package to resolve to exactly a given version, you can use `resolve --only`:
+
+```
+  jspm resolve --only endpoint:package@version
+```
+
+This will ensure that the version solution given is used in all constraints, regardless of whether those constraints are broken.
+
+Be very careful using this, as once a version constraint has been broken, say using `jquery@2.1.1` in a range accepting `jquery@^1`, jspm will no longer alter that dependency and consider it manually overridden.
+
+### Uninstalling and Cleaning
+
+To uninstall a package:
+
+```
+  jspm uninstall jquery
+       Clearing configuration for github:components/jquery@2.1.3
+       Removing package files for github:components/jquery@2.1.3
+  
+  ok   Uninstall complete.
+```
+
+The package will be removed from the package.json and the package files will also be removed so long as there are no other packages depending on them.
+
+Run `jspm clean` at any time to perform this same clearing operation.
+
+### Other Options
 
 Use `-o` or `--override` to force-set the package override for a package that needs extra configuration. See https://github.com/jspm/registry#testing-package-overrides.
+
+Use `-f` or `--force` with the install command to ensure the cache is completely refreshed for all installs. Usually this is unnecessary but can be useful if you've made manual edits or have patched endpoint code.
