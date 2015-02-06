@@ -26,4 +26,13 @@ You can also add any plugin name after the `!` to load with a different plugin t
 import styleAsText from '/some/style.css!text';
 ```
 
-Note that plugins are supported for all module formats.
+Note that plugins are supported for all module formats, and dynamic requires as well:
+
+```javascript
+require('./local/config.json!');
+exports.lazyLoadComponent = function() {
+  return System.import('component.jsx!').then(function(component) {
+    return component;
+  });
+}
+```
