@@ -1,3 +1,13 @@
+* [Install Variations](#install-variations)
+* [Versioning](#versioning)
+* [Reproducible Installs](#reproducible-installs)
+* [Updating Packages](#updating-packages)
+* [Inspecting Dependencies](#inspecting-dependencies)
+* [Resolving Conflicts](#resolving-conflicts)
+* [Uninstalling and Cleaning](#uninstalling-and-cleaning)
+* [Other Options](#other-options)
+* [Resolution Algorithm](#resolution-algorithm)
+
 ### Install Variations
 
 #### Naming
@@ -78,7 +88,7 @@ Arbitrary ranges `x`, `x.y`:
 
 These are the only allowed forms. A literal `x` in ranges and arbitrary version ranges (`>`) are not supported by jspm.
 
-### Version Lock
+### Reproducible Installs
 
 All install ranges are saved in the `package.json` file, with the exact version solution saved in to `config.js`. Both of these files should be checked into version control.
 
@@ -88,7 +98,7 @@ To reproduce an install of the `package.json` to the exact version ranges in the
   jspm install
 ```
 
-### Update Packages
+### Updating Packages
 
 To update all installed packages within their version ranges use:
 
