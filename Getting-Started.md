@@ -41,7 +41,7 @@ If you ever need to reset any of these properties, you can modify the package.js
 
 It is possible to run through the above prompts again at any time with `jspm init -p`.
 
-> Note that while jspm aims to be as backwards-compatible as possible, there are still breaking changes which need to be pushed out from time to time. As a result there is a small chance a project may not work as expected with newer releases of jspm. To be certain you will always get the expected behaviour, you can locally install jspm into your project as a NodeJS dependency - `npm install jspm`. When running the jspm CLI, it will then use this locally installed version. You can check which version is being used with `jspm -v`, which should note `Running against local install` if it's installed locally.
+> Note that while jspm aims to be as backwards-compatible as possible, there are still breaking changes which need to be pushed out from time to time. As a result there is a small chance an old project may not work as expected with newer releases of jspm. To be certain you will always get the expected behaviour, you can locally install jspm into your project as a NodeJS dependency - `npm install jspm`. When running the jspm CLI, it will then use this locally installed version. You can check which version is being used with `jspm -v`, which should note `Running against local install` if it's installed locally.
 
 ### 3. Install any packages from the jspm Registry, GitHub or npm:
 
