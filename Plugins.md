@@ -26,7 +26,7 @@ You can also add any plugin name after the `!` to load with a different plugin t
 import styleAsText from '/some/style.css!text';
 ```
 
-Note that plugins are supported for all module formats, and dynamic requires as well:
+Note that plugins are supported for all module formats, and dynamic imports as well:
 
 ```javascript
 require('./local/config.json!');
