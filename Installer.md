@@ -1,12 +1,12 @@
-* [Install Variations](#install-variations)
-* [Versioning](#versioning)
-* [Reproducible Installs](#reproducible-installs)
-* [Updating Packages](#updating-packages)
-* [Inspecting Dependencies](#inspecting-dependencies)
-* [Resolving Conflicts](#resolving-conflicts)
-* [Uninstalling and Cleaning](#uninstalling-and-cleaning)
-* [Other Options](#other-options)
-* [Resolution Algorithm](#resolution-algorithm)
+[Install Variations](#install-variations)
+[Versioning](#versioning)
+[Reproducible Installs](#reproducible-installs)
+[Updating Packages](#updating-packages)
+[Inspecting Dependencies](#inspecting-dependencies)
+[Resolving Conflicts](#resolving-conflicts)
+[Uninstalling and Cleaning](#uninstalling-and-cleaning)
+[Other Options](#other-options)
+[Resolution Algorithm](#resolution-algorithm)
 
 ### Install Variations
 
