@@ -2,7 +2,7 @@ Plugins are listed at the top of the jspm registry https://github.com/jspm/regis
 
 Another list of plugins is maintained at the [SystemJS project page](https://github.com/systemjs/systemjs#plugins).
 
-Plugins can be installed by name;
+Plugins can be installed by name:
 
 ```
   jspm install css
