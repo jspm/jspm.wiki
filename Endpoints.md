@@ -61,8 +61,6 @@ We now have an `npm` endpoint based on a custom registry and authentication whic
 
 #### GitHub enterprise support
 
-> This is specifically for GitHub enterprise. Private GitHub can be managed by simply configuring the 
-
 It is possible to create a GitHub enterprise support with:
 
 ```
