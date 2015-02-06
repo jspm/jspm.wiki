@@ -2,41 +2,9 @@ jspm delegates all specific repository operations including lookups, downloads a
 
 For example, the [Registry endpoint](https://github.com/jspm/registry-endpoint), [GitHub endpoint](https://github.com/jspm/github/), or [npm endpoint](https://github.com/jspm/npm).
 
-Custom endpoints can be easily created based on the [Endpoint API](#Endpoint-API).
+Custom endpoints can be easily created by exporting a new package following this Endpoint API.
 
 Please do ask questions or create suggestions to help make this documentation better.
-
-# Endpoint Configuration
-
-### Examples
-
-#### Create a new endpoint:
-
-```
-jspm endpoint create jspm-myspecial-endpoint endpointname
-```
-
-`jspm-myspecial-endpoint` is the Node module name of the endpoint. 
-
-Many different endpoints can be created from the same endpoint class with different configurations.
-
-#### Configure an existing endpoint:
-
-```
-jspm endpoint config github
-```
-
-This runs the `configure` hook of the endpoint which can create prompts for various settings.
-
-#### Manually edit config:
-
-```
-jspm config endpoints.github.remote https://custom-remote
-```
-
-Configuration for an endpoint is provided as the options data into the endpoint constructor.
-
-This is stored at `~/.jspm/config` under the `endpoints.endpointName` object, which can be set through the configuration function as above.
 
 # Endpoint API Version 1.3
 
