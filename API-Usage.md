@@ -72,6 +72,8 @@ jspm.import('fs').then(function(fs) {
 
 jspm supports all Node libraries on the server and uses their Browserify equivalents in the browser.
 
+[Read more about NodeJS usage of jspm](https://github.com/jspm/jspm-cli/wiki/NodeJS-Usage).
+
 #### bundle(expression, fileName, options) -> Promise()
 
 ```javascript
