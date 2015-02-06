@@ -106,11 +106,13 @@ To update a specific package only:
 
 jspm's version resolution algorithm considers every installation process as a tree operation on an existing install tree being merged with a new install tree.
 
-When doing a new install the primary dependency being installed (the dependency stored in the package.json) is always installed to its latest version. Any other forks in the existing are always tested for upgrades to this version if possible. This is done to ensure that the code you develop is using dependency versions free of bugs. There is no back-tracking constraint-solving here because ironing out bugs is the primary requirement.
+When doing a new install the primary dependency being installed (the dependency stored in the package.json) is always installed to its latest version. Any other forks of this package in the existing are always tested for upgrades to this version if possible. This is done to ensure that the code you develop is using dependency versions free of bugs. There is no back-tracking constraint-solving here because ironing out bugs is the primary requirement.
 
 Back-tracking does still come into play when looking at sub-dependencies, which are allowed to back-track to minimize forks. If a published package bug fix had needed to push out a bug fix patch for a dependency, it should have bumped its dependency range, so it is assumed that sub-dependencies can be pushed back to their lowest versions so far as is needed within constraint solving.
 
 In this way, these resolution solutions are all handled greedily on a case-by-case basis within these trees by the install algorithm.
+
+If the install causes an existing dependency to break because of new resolutions, you can revert and install with `jspm install --lock newpackage`. This will then not alter any of the existing resolutions in the tree at all, only performing deduping in the new tree.
 
 For further interest, the code for the resolution algorithm can be found in .
 
