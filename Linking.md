@@ -1,18 +1,34 @@
-Local linking allows linking local folders to be installed instead of using the remote versions of packages.
+When developing multiple packages locally, `jspm link` allows these local packages to be made available for installation through jspm.
 
-Linked packages still need to be linked into a full endpoint, package and version.
+> There are some differences to standard linking workflows when linking with jspm, so its advisable to read these notes carefully.
+
+Linked packages are linked into a full endpoint, package and version name like `github:my/repo@dev`. Ideally this is the endpoint name that will be published so that linked packages can be replaced with their published counterparts easily.
+
+### 1. Use `jspm link` to add a package to the global link cache
 
 ```
   cd my-local-package
-  jspm link npm:pkg@1.2.3
+  jspm link github:my/repo@dev
 ok   Package linked.
-
-  cd ../my-jspm-app
-  jspm install --link npm:pkg@1.2.3
 ```
 
-`my-jspm-app` gets a symlink to a globally linked version of `my-local-package`. But changes to `my-local-package` do require
-running `jspm link npm:pkg@1.2.3` again to update the link cache, as jspm runs build operations on the package when adding npm compatibility.
+Note that because endpoints apply arbitrary build operations to packages, and jspm also does some build operations, every code change to the local package requires `jspm link` be run again from that folder. A watch task could be set up to manage this, an issue for creating this project is being tracked at https://github.com/jspm/jspm-cli/issues/481.
 
-To reinstall from origin a linked package, use `jspm install --unlink`.
+### 2. Use `jspm install --link` to install a package from the global link cache
 
+```
+  cd my-jspm-app
+  jspm install --link github:my/repo@dev
+```
+
+The linked package will be symlinked into `jspm_packages`, and its dependencies will be installed down the tree.
+
+If linking packages that depend on eachother, start with the lowest in the dependency tree first.
+
+### 3. Use `jspm install --unlink` to replace a linked install with the published package
+
+```
+  jspm install --unlink github:my/repo@dev
+```
+
+This will then replace the symlinked package with an installed version from the original repo on GitHub, undoing the linking operation.
