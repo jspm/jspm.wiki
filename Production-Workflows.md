@@ -1,7 +1,8 @@
 There are three main workflows for production:
-1. Compile into a bundle.
-2. Create a self-executing bundle
-3. Cache the dependency tree for flat multiplexing via SPDY / HTTP2.
+
+1. [Compile into a bundle](#creating-a-bundle)
+2. [Create a self-executing bundle](#Creating-a-self-executing-bundle)
+3. [Cache the dependency tree for flat multiplexing via SPDY / HTTP2](#Creating-a-Dependency-Cache)
 
 ### Creating a Bundle
 
