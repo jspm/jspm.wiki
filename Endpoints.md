@@ -68,7 +68,7 @@ It is possible to create a GitHub enterprise support with:
 Are you setting up a GitHub Enterprise endpoint? [yes]: 
 Enter the hostname of your GitHub Enterprise server: mycompany.com
 Would you like to set up your GitHub credentials? [yes]: 
-...
+```
 
 ### Creating a Private Registry
 
