@@ -51,7 +51,7 @@ Say I want to create an ES6 package that uses the CSS and JSX plugins to export 
 
 ```
 jspm init -y
-jspm install css jsx react
+jspm install css jsx react@0.13.0-beta.1
 ```
 
 By default the `lib` folder is the folder that is set as `directories.lib` and is what users will be requiring from.
@@ -68,9 +68,27 @@ export default class Component extends React.component {
 }
 ```
 
-We then set the package.json `main` to `index.jsx!`.
+We then set the package.json `main` to `index.jsx!`, and the package.json `format` to `es6`.
 
-Publishing a version tag to GitHub then allows users to easily load this component with:
+Because this package will only be available for jspm users, we can also write all the properties at the base-level and add a `registry: jspm` property instead. This gives us:
+
+```json
+{
+  "directories": {
+    "lib": "lib"
+  },
+  "main": "index.jsx!",
+  "format": "es6",
+  "registry": "jspm",
+  "dependencies": {
+    "css": "^0.1.0",
+    "jsx": "^0.1.1",
+    "react": "0.13.0-beta.1"
+  }
+}
+```
+
+Publishing this package under a `v0.1.0` version tag to GitHub then allows users to easily load this component with:
 
 ```
   jspm install github:my/react-component@0.1.0
