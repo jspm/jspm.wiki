@@ -3,7 +3,7 @@ Code published for jspm can fall into two main scenarios:
 * [Writing a library for consumption in jspm and other environments](#writing-a-library-for-consumption-in-jspm-and-other-environments)
 * [Writing a library or application for usage just with jspm](#writing-a-library-or-application-for-usage-just-with-jspm)
 
-### Writing a library for consumption in other environments
+### Writing a library for consumption in jspm and other environments
 
 This is the most common case if you're writing a piece of utility code that you want to be available to as many users as possible.
 
