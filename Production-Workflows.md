@@ -67,6 +67,14 @@ You can also use arithmetic bundle:
 
 This command will make main-bundle.js file with app/main and app/core module excluded.
 
+If wanting to move back to separate file mode, you can remove the bundle configuration manually from the `config.js` file, or use:
+
+```
+  jspm unbundle
+```
+
+Which will automatically clear out any injected bundle configuration.
+
 ### Creating a self-executing bundle
 
 To create an output distributable script file that can be included entirely on its own independent of SystemJS and jspm, we can use `bundle-sfx`.
