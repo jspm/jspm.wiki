@@ -7,11 +7,9 @@ Code published for jspm can fall into two main scenarios:
 
 This is the most common case if you're writing a piece of utility code that you want to be available to as many users as possible.
 
-Whenever you are writing general code you want to be available for others, that does not need custom jspm feature support, this is the advised workflow to maximize code portability.
+Whenever you are writing general code you want to be available for others, that does not need custom jspm feature support, this is the advised workflow to maximize code portability as publishing to npm will get your code far more user support than publishing only for jspm.
 
 The suggestion here is to write your code directly for the primary environment (say as an npm Node package or as a global script), and then simply adapt the project for inclusion through jspm with [jspm package configuration](https://github.com/jspm/registry/wiki/Configuring-Packages-for-jspm).
-
-Publishing to npm will get your code far more user support than publishing only for jspm.
 
 ### Writing a library or application for usage just with jspm
 
