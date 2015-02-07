@@ -1,7 +1,7 @@
 Code published for jspm can fall into two main scenarios:
 
 * [Writing a library for consumption in jspm and other environments](#writing-a-library-for-consumption-in-jspm-and-other-environments)
-* [Writing a library or application for usage only with jspm](#writing-a-library-or-application-for-usage-only-with-jspm)
+* [Writing a library or application for usage just with jspm](#writing-a-library-or-application-for-usage-just-with-jspm)
 
 ### Writing a library for consumption in other environments
 
