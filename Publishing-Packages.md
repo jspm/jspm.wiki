@@ -66,7 +66,9 @@ export default class Component extends React.component {
 }
 ```
 
-We then set the package.json `main` to `index.jsx!`, and the package.json `format` to `es6`.
+We can test this package locally in the browser with `System.import('app/index.jsx!')`.
+
+Then to publish set the package.json `main` to `index.jsx!`, and the package.json `format` to `es6`.
 
 Because this package will only be available for jspm users, we can also write all the properties at the base-level and add a `registry: jspm` property instead. This gives us:
 
