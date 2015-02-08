@@ -1,1 +1,1 @@
-[Back to Docs Home](https://github.com/jspm/jspm-cli/wiki)
+[Documentation Contents](https://github.com/jspm/jspm-cli/wiki)
