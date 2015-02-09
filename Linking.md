@@ -14,6 +14,14 @@ ok   Package linked.
 
 Note that because endpoints apply arbitrary build operations to packages, and jspm also does some build operations, every code change to the local package requires `jspm link` be run again from that folder. A watch task could be set up to manage this, an issue for creating this project is being tracked at https://github.com/jspm/jspm-cli/issues/481.
 
+When linking over an existing package, jspm will ask to confirm the relink. Because this is a common workflow, it is advisable to use:
+
+```
+  jspm link github:my/repo@dev -y
+```
+
+to auto-confirm this prompt.
+
 ### 2. Use `jspm install --link` to install a package from the global link cache
 
 ```
