@@ -19,4 +19,6 @@ Just like `jspm run`, the [jspm API provides an import function](https://github.
 
 All Node core modules are available in the jspm registry and can be installed by their names.
 
+This includes: assert, buffer, child_process, cluster, console, constants, crypto, dgram, dns, domain, events, fs, http, https, net, os, path, process, punycode, querystring, readline, repl, stream, string_decoder, timers, tls, tty, url, util, vm, zlib.
+
 When running in Node, they use their native implementations, and when running the browser, the [Browserify core shims](https://github.com/substack/node-browserify#compatibility) are used instead.
