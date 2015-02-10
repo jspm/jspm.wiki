@@ -2,6 +2,7 @@
 
 * [Getting Started](https://github.com/jspm/jspm-cli/wiki/Getting-Started)
 * [Installing Packages](https://github.com/jspm/jspm-cli/wiki/Installing-Packages)
+* [Plugins](https://github.com/jspm/jspm-cli/wiki/Plugins)
 * [Production Workflows](https://github.com/jspm/jspm-cli/wiki/Production-Workflows)
 * [Publishing Packages](https://github.com/jspm/jspm-cli/wiki/Publishing-Packages)
 * [Endpoints](https://github.com/jspm/jspm-cli/wiki/Endpoints)
