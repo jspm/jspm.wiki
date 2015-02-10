@@ -12,28 +12,20 @@
 
 Package.json file does not exist, create it? [yes]: 
 Would you like jspm to prefix the jspm package.json properties under jspm? [yes]: 
-Enter the package name for the project: 
 Enter server baseURL (public folder path) [.]: 
-Enter project code folder [./]: lib
+Enter project published code folder [./]: lib
 Enter jspm packages folder [./jspm_packages]: 
 Enter config file path [./config.js]: 
-Configuration file config.js doesn't exist, create it? [yes]: 
-ok   The app/* path has been set to lib/*.js.
-     To alter this path, set the directories.lib in the package.json or run jspm init -p to set the code folder.
-
-
+Configuration file config.js doesn't exist, create it? [yes]:
 Enter client baseURL (public folder URL) [/]: 
 Which ES6 transpiler would you like to use, Traceur or 6to5? [traceur]:
 ```
 
-Note we set the **project code folder** to _lib_ above.
-
   Sets up the package.json and configuration file.
   Note `jspm init` happens automatically if you try installing into an empty project too.
 
-* **Project package name**: When loading your own code, this will be the name we load from - `System.import('myapp/main')`. _Defaults to app - `System.import('app/main')`_.
 * **baseURL**: This should be set to the public folder where your server will serve from, relative to the package.json file. _Defaults to the package.json folder itself._
-* **Project code folder**: The folder where you will write your code. It should be within the baseURL. Defaults to the baseURL itself.
+* **Project published code folder**: The folder to use when the package is installed into another app.
 * **jspm packages folder**: The folder where jspm will install external dependencies.
 * **Config file path**: The jspm config file for your application. Should be within the baseURL and checked in to version control.
 * **Client baseURL**: The URL from the browser where the public folder is hosted.
@@ -94,7 +86,7 @@ In an HTML page include the automatically downloaded SystemJS loader along with 
   <script src="jspm_packages/system.js"></script>
   <script src="config.js"></script>
   <script>
-    System.import('app/main');
+    System.import('lib/main');
   </script>
   ```
 
@@ -105,14 +97,12 @@ Run a local server and view the page, or run the browser with the [file access f
 ### 6. Bundle for production
 
 ```
-  jspm bundle app/main --inject
+  jspm bundle lib/main --inject
 ```
 
 Refresh the browser, and see the entire app loaded from a single bundle file.
 
-Alternatively, use `jspm bundle-sfx app/main` to create a bundle script that can be used on its own with a `<script>` tag independent of `config.js` and `system.js`.
-
-> Note we bundle `app/main` instead of `lib/main` so that the bundle is named correctly for jspm.
+Alternatively, use `jspm bundle-sfx lib/main` to create a bundle script that can be used on its own with a `<script>` tag independent of `config.js` and `system.js`.
 
 ### Next Steps
 
