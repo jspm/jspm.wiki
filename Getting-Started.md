@@ -25,7 +25,7 @@ Which ES6 transpiler would you like to use, Traceur or 6to5? [traceur]:
   Note `jspm init` happens automatically if you try installing into an empty project too.
 
 * **baseURL**: This should be set to the public folder where your server will serve from, relative to the package.json file. _Defaults to the package.json folder itself._
-* **Project published code folder**: The folder to use when the package is installed into another app.
+* **Project code folder**: The folder to use when the package is installed into another app.
 * **jspm packages folder**: The folder where jspm will install external dependencies.
 * **Config file path**: The jspm config file for your application. Should be within the baseURL and checked in to version control.
 * **Client baseURL**: The URL from the browser where the public folder is hosted.
