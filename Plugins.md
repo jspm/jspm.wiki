@@ -1,14 +1,13 @@
+* [Using Plugins](#using-plugins)
+* [CSS](#css)
+* [Compiler Plugins](#compiler-plugins)
+* [Resource Plugins](#resource-plugins)
+
 Plugins are listed at the top of the jspm registry https://github.com/jspm/registry/blob/master/registry.json#L2.
 
-Another list of plugins is maintained at the [SystemJS project page](https://github.com/systemjs/systemjs#plugins).
+### Using Plugins
 
-Plugins can be installed by name:
-
-```
-  jspm install css
-```
-
-> Plugins should always be declared as dependencies of the package they are used in - they are contextual modules just like any other dependency.
+Plugins are installed like any other dependency in jspm.
 
 To use a plugin, add a `!` to the end of a require:
 
@@ -38,3 +37,42 @@ exports.lazyLoadComponent = function() {
   });
 }
 ```
+
+> Plugins should always be declared as dependencies of the package they are used in - they are contextual modules just like any other dependency.
+
+### CSS
+
+CSS is supported in jspm through the `css` plugin:
+
+```
+  jspm install css
+```
+
+CSS can then be declared as a dependency in the tree:
+
+```javascript
+import './component.css!';
+```
+
+CSS should always be a dependency in your package.json if sharing a package that has CSS plugin requires of this form.
+
+#### CSS Builds
+
+The CSS plugin will inline and combine CSS requires into the bundle output when using `jspm bundle`. The following options can be added to the jspm configuration file to alter this behaviour further:
+
+* `buildCSS: false` add this option to opt-out of CSS inlining, and instead have the CSS loaded as separate files in production.
+* `separateCSS: true` add this option to create a `bundle.js` AND a `bundle.css` file which can be included with a separate link tag.
+
+Read more at the CSS plugin project page - https://github.com/systemjs/plugin-css.
+
+### Compiler Plugins
+
+Compiler plugins are plugins like [jsx](https://github.com/floatdrop/plugin-jsx) that allow you to load from other languages. These provide implementations of the `translate` hook, which makes them **buildable**.
+
+That is, when using `jspm bundle` compilations will be inline automatically, and the plugin itself will not be used in production. When in development, the plugin can optionally support in-browser compilation.
+
+> Separate file production of compiler plugins using pre-compilation is not currently supported, although this is a feature that is planned for implementation in future. For now only use compiler plugins if you're using jspm bundling.
+
+### Resource Plugins
+
+These are plugins that are used to load production resources. For example, using the CSS plugin with builds disabled or the [image](https://github.com/systemjs/plugin-image) plugin. The plugin does not build at all, and runs in production.
