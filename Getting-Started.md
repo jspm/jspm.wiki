@@ -13,7 +13,7 @@
 Package.json file does not exist, create it? [yes]: 
 Would you like jspm to prefix the jspm package.json properties under jspm? [yes]: 
 Enter server baseURL (public folder path) [.]: 
-Enter project published code folder [./]: lib
+Enter project code folder [./]: lib
 Enter jspm packages folder [./jspm_packages]: 
 Enter config file path [./config.js]: 
 Configuration file config.js doesn't exist, create it? [yes]:
