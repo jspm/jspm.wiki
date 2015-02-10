@@ -6,6 +6,7 @@
 
 * [React Starter Repo](https://github.com/tinkertrain/jspm-react)
 * [Yeoman Generator for a jspm library](https://github.com/djindjic/generator-jspm-lib)
+* [Foundation on Express starter template](https://github.com/lyphtec/express-foundation-template)
 
 ## Test Integration
 
