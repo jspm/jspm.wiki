@@ -14,7 +14,7 @@ Package.json file does not exist, create it? [yes]:
 Would you like jspm to prefix the jspm package.json properties under jspm? [yes]: 
 Enter the package name for the project: 
 Enter server baseURL (public folder path) [.]: 
-Enter project code folder [./lib]: 
+Enter project code folder [./]: lib
 Enter jspm packages folder [./jspm_packages]: 
 Enter config file path [./config.js]: 
 Configuration file config.js doesn't exist, create it? [yes]: 
@@ -25,6 +25,8 @@ ok   The app/* path has been set to lib/*.js.
 Enter client baseURL (public folder URL) [/]: 
 Which ES6 transpiler would you like to use, Traceur or 6to5? [traceur]:
 ```
+
+Note we set the **project code folder** to _lib_ above.
 
   Sets up the package.json and configuration file.
   Note `jspm init` happens automatically if you try installing into an empty project too.
