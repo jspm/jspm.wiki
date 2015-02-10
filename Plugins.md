@@ -13,28 +13,17 @@ To use a plugin, add a `!` to the end of a require:
 import './some/style.css!';
 ```
 
-Internally, SystemJS will look for the plugin at `System.import('css', __moduleName)`, worked out from the extension name.
-
-You can also add any plugin name after the `!` to load with a different plugin than the extension name:
+The plugin name is taken from the extension name. You can also add any plugin name after the `!` to load with a different plugin than the extension name:
 
 ```
-  jspm install text
+  jspm install json
 ```
 
 ```javascript
-import styleAsText from '/some/style.css!text';
+import config from './config-service!json';
 ```
 
-Note that plugins are supported for all module formats, and dynamic imports as well:
-
-```javascript
-require('./local/config.json!');
-exports.lazyLoadComponent = function() {
-  return System.import('component.jsx!').then(function(component) {
-    return component;
-  });
-}
-```
+Plugins can also be used in dynamic imports - `System.import('component.jsx!')`;
 
 > Plugins should always be declared as dependencies of the package they are used in - they are contextual modules just like any other dependency.
 
@@ -60,6 +49,8 @@ The CSS plugin will inline and combine CSS requires into the bundle output when 
 
 * `buildCSS: false` add this option to opt-out of CSS inlining, and instead have the CSS loaded as separate files in production.
 * `separateCSS: true` add this option to create a `bundle.js` AND a `bundle.css` file which can be included with a separate link tag.
+
+If using CSS imports, it is advisable to follow [modular CSS best practises](https://github.com/systemjs/plugin-css#modular-css-concepts).
 
 Read more at the CSS plugin project page - https://github.com/systemjs/plugin-css.
 
