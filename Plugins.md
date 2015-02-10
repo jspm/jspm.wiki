@@ -3,11 +3,9 @@
 * [Compiler Plugins](#compiler-plugins)
 * [Resource Plugins](#resource-plugins)
 
-Plugins are listed at the top of the jspm registry https://github.com/jspm/registry/blob/master/registry.json#L2.
-
 ### Using Plugins
 
-Plugins are installed like any other dependency in jspm.
+Plugins are installed like any other dependency in jspm, and are [listed at the top of the jspm registry](https://github.com/jspm/registry/blob/master/registry.json#L2).
 
 To use a plugin, add a `!` to the end of a require:
 
