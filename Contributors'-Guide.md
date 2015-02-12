@@ -27,7 +27,7 @@ Quick links to these issues are:
 The easiest way to develop jspm is with npm link:
 
 ```
-  git clone git@github.com:jspm/jspm-cli
+  git clone https://github.com/jspm/jspm-cli.git
   cd jspm-cli
 ```
 
