@@ -100,6 +100,26 @@ For npm, you may wish to automate the loading of config from npmrc. This can be 
 
 Which will just respond with defaults to all questions asked during endpoint install.
 
+#### Travis CI
+
+To configure endpoints through TravisCI, use the Travis CLI tool to encrypt the auth token:
+
+```
+travis encrypt 'GH_TOKEN=[AUTH_TOKEN]'
+``
+
+Then include it in Travis.yml:
+
+```yml
+env:
+  global:
+  - secure: [ENCRYPTED_STRING]
+
+before_install:
+- npm install -g jspm
+- jspm config endpoints.github.auth $GH_TOKEN
+```
+
 ### Creating a Private Registry
 
 You may wish to run your own registry instead of using the publicly maintained default. Running your own registry is particularly useful if you want to create short names to private packages.
