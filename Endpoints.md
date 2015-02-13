@@ -106,7 +106,7 @@ To configure endpoints through TravisCI, use the Travis CLI tool to encrypt the 
 
 ```
 travis encrypt 'GH_TOKEN=[AUTH_TOKEN]'
-``
+```
 
 Then include it in Travis.yml:
 
