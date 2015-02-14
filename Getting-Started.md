@@ -70,7 +70,7 @@ We can now write into our `lib` folder code that loads our dependencies, in any 
   
   lib/bootstrap.js
   ```javascript
-    import _ from 'lodash-node/modern/objects/isEqual';
+    import _ from 'lodash-node/modern/lang/isEqual';
     import $ from 'jquery';
     import underscore from 'myname';
   
