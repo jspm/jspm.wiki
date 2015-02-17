@@ -6,7 +6,7 @@ Custom endpoints can be easily created by exporting a new package following this
 
 Please do ask questions or create suggestions to help make this documentation better.
 
-# Endpoint API Version 1.3
+# Endpoint API Version 1.4
 
 ### Constructor
 
@@ -21,6 +21,7 @@ Please do ask questions or create suggestions to help make this documentation be
 
 * `apiVersion` is the current endpoint API version string of the form `MAJOR`.`MINOR` (patch versions are not applicable to an API since all changes are public API changes).
 * `versionString` represents the minor and major version of the endpoint, which is used in the caching hash of packages. This can be altered and written to the instance allowing for custom endpoint cache invalidation - `this.versionString = options.versionString + '.53'`.
+* `timeout` is the timeout in seconds that will apply before an endpoint hook call is retried automatically. The endpoint should automatically cancel any requests after this timeout time as their responses won't be used after that. Endpoint promise errors will also result in a retry.
 * Any other options are as set from the endpoint-specific config.
 
 ### Methods
