@@ -18,7 +18,10 @@ Options includes:
 
 * `apiVersion` is the current endpoint API version string of the form `MAJOR`.`MINOR` (patch versions are not applicable to an API since all changes are public API changes).
 * `versionString` represents the minor and major version of the endpoint, which is used in the caching hash of packages. This can be altered and written to the instance allowing for custom endpoint cache invalidation - `this.versionString = options.versionString + '.53'`.
-* `timeout` is the timeout in seconds that will apply before an endpoint hook call is retried automatically. The endpoint should automatically cancel any requests after this timeout time as their responses won't be used after that. Endpoint promise errors will also result in a retry. Default is 120 seconds.
+* `timeouts` an object containing timeouts for hooks. Values are in seconds that will apply before an endpoint hook call is retried automatically. The endpoint hook should cancel any requests after this timeout time as their responses won't be used after that. Endpoint promise errors will also result in a retry.
+  * `timeouts.lookups` used for all lookup-style hooks, default is 30 seconds.
+  * `timeouts.download` used for the download hook, default is 300 seconds.
+  * `timeouts.build` used for the build hook, default is 120 seconds.
 * `tmpDir` is a folder the endpoint can use to store temporary files. This folder persists and is shared between installs.
 * Any other options are as set from the endpoint-specific config.
 
