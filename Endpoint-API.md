@@ -66,7 +66,7 @@ Options includes:
 ```
 
 * Used to apply modification operations to the package.json file prior to build operations.
-* Called before reading dependencies, allowing for endpoint-specific custom dependency formats.
+* Called before reading dependencies, allowing for endpoint-specific custom dependency formats to be converted into jspm-form here.
 * This function, as well as the build, are separated from the transport implementations to enable linking workflows.
 * Package.json provided already has overrides added, and the `jspm` property applied as an override. The `jspm` property containing the override that was applied is still provided.
 
