@@ -6,7 +6,7 @@ Custom endpoints can be easily created by exporting a new package following this
 
 Please do ask questions or create suggestions to help make this documentation better.
 
-# Endpoint API Version 1.4
+# Endpoint API Version 1.5
 
 ### Constructor
 
@@ -26,16 +26,6 @@ Options includes:
 * Any other options are as set from the endpoint-specific config.
 
 ### Methods
-
-#### parse(name)
-```
-  -> { package, path }
-```
-
-* Parses a module name into package name and path:
-  `github:components/jquery@1.2.3/some/path` -> `{ package: 'github:components/jquery@1.2.3', path: 'some/path' }`
-
-* Can throw an error to indicate an invalid package name.
 
 #### locate(packageName), optional
 
@@ -96,6 +86,18 @@ Options includes:
 * **For the registry endpoint only.**
 * The registry endpoint can also provide overrides for all packages for all other endpoints, as well as the locate hook which allows the registry locating.
 * It is configured through `jspm config registry registryEndpointName`.
+
+#### static format
+
+A regular expression that can be used to verify a package path for the endpoint.
+
+For example, for the path `github:components/jquery@1.2.3/some/path`, it should be able to match `components/jquery@1.2.3/some/path`.
+
+If using capturing groups, the first capturing group should return the package name part (`components/jquery@1.2.3`). If not using capturing groups, the regular expression should match just this package name part. This is used by jspm to be able to separate the package name from the subpath.
+
+For example, both `/^[^\/]+\/[^\/]+/` and `/(^[^\/]+\/[^\/]+)(\/.+)?/` would be valid for the GitHub endpoint.
+
+If a package does not pass this format regular expression, an error will be thrown.
 
 #### static configure (config, ui), optional
 ```
