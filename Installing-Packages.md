@@ -24,13 +24,7 @@ This is equivalent to writing:
   jspm install jquery=github:components/jquery
 ```
 
-Or even:
-
-```
-  jspm install github:components/jquery
-```
-
-Since the alias `jquery` is automatically generated in the above from the package name.
+(`jspm install github:components/jquery` will install into the name `components/jquery` by default).
 
 Multiple installs can be performed by separating installs with a space:
 
