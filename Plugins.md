@@ -7,6 +7,12 @@
 
 [SystemJS plugins](https://github.com/systemjs/systemjs#plugins) are installed like any other dependency in jspm, [and can be found listed at the top of the jspm registry](https://github.com/jspm/registry/blob/master/registry.json#L2).
 
+Plugins are installed by name:
+
+```
+  jspm install css
+```
+
 To use a plugin, add a `!` to the end of a require:
 
 ```javascript
