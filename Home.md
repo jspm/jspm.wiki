@@ -11,6 +11,7 @@
 ### Advanced Documentation
 
 * [NodeJS Usage](https://github.com/jspm/jspm-cli/wiki/NodeJS-Usage)
+* [The "registry" Property](https://github.com/jspm/jspm-cli/wiki/The-%22registry%22-Property)
 * [API Usage](https://github.com/jspm/jspm-cli/wiki/API-Usage)
 * [Endpoint API](https://github.com/jspm/jspm-cli/wiki/Endpoint-API)
 
