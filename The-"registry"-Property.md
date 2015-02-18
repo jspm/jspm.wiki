@@ -6,7 +6,7 @@ This then enables jspm to know what is meant by the `dependencies` property in t
 
 In addition, edge-case dependency values can then be converted into jspm values. For example, npm installs from GitHub repos with the syntax `git+ssh://git@github.com:npm/npm.git#v1.0.27`, which can then be converted internally into the jspm-compatible `github:npm/npm@1.0.27`.
 
-All of these conversions are handled by the endpoints itself using the [processPackageConfig hook of the Endpoint API](https://github.com/jspm/jspm-cli/wiki/Endpoint-API#processpackageconfig-pjson-optional).
+These dependency conversions are handled by the endpoint itself using the [processPackageConfig hook](https://github.com/jspm/jspm-cli/wiki/Endpoint-API#processpackageconfig-pjson-optional) of the Endpoint API.
 
 In future the `registry` property is planned to support automated publishing workflows as well.
 
