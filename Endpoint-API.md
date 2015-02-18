@@ -99,6 +99,8 @@ For example, both `/^[^\/]+\/[^\/]+/` and `/(^[^\/]+\/[^\/]+)(\/.+)?/` would be 
 
 If a package does not pass this format regular expression, an error will be thrown.
 
+If no value is provided, the default is taken to be `/^[^\/]+/`.
+
 #### static configure (config, ui), optional
 ```
   -> Promise for config
