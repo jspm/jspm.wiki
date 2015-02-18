@@ -87,7 +87,7 @@ Options includes:
 * The registry endpoint can also provide overrides for all packages for all other endpoints, as well as the locate hook which allows the registry locating.
 * It is configured through `jspm config registry registryEndpointName`.
 
-#### static format
+#### static packageFormat
 
 A regular expression that can be used to verify a package path for the endpoint.
 
