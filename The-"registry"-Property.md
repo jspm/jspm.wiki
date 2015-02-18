@@ -1,17 +1,19 @@
 The goal of jspm is to enable an open and interoperable package management ecosystem.
 
-Packages loaded through jspm declare their `registry` property in their package.json to handle.
+Packages loaded through jspm declare the `registry` property in their package.json, indicating which endpoint name is responsible for the package.
 
-This enables jspm to know what is meant by the `dependencies` property in the package.json. A value of `"lodash": "^3.2.0"` has meaning for the npm registry, very different from other registries.
+This then enables jspm to know what is meant by the `dependencies` property in the package.json. A value of `"lodash": "^3.2.0"` has meaning for the npm registry, which can very different from other registries.
 
 In addition, edge-case dependencies values can then be converted into jspm values. For example, npm installs from GitHub repos with the syntax `git+ssh://git@github.com:npm/npm.git#v1.0.27`, which can then be converted internally into the jspm-compatible `github:npm/npm@1.0.27`.
+
+All of these conversions are handled by the endpoints itself using the [processPackageConfig hook of the Endpoint API](https://github.com/jspm/jspm-cli/wiki/Endpoint-API#processpackageconfig-pjson-optional).
 
 In future the `registry` property is planned to support automated publishing workflows as well.
 
 Some important edge cases of this registry handling are:
 
 * Packages without any `registry` property on GitHub will have their dependencies ignored.
-* Packages on GitHub that set `"registry": "npm"` will have their sources run through the npm conversion process provided by the `build` hook of the npm registry endpoint in jspm. The same applies for linked packages.
+* Packages on GitHub that set `"registry": "npm"` will have their sources run through the npm conversion build process provided by the `build` hook of the npm registry endpoint in jspm. The same applies for linked packages.
 * Packages on GitHub that want to load dependencies from GitHub can set `"registry": "github"`.
 * A generic registry property, `"registry": "jspm"` allows packages simply to indicate to jspm that they are jspm-compatible. Non-canonical dependency names (eg `"jquery": "*"`) are then taken looked up in the jspm registry (to get `github:components/jquery`).
 
