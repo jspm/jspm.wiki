@@ -8,7 +8,7 @@ In addition, edge-case dependency values can then be converted into jspm values.
 
 These dependency conversions are handled by the endpoint itself using the [processPackageConfig hook](https://github.com/jspm/jspm-cli/wiki/Endpoint-API#processpackageconfig-pjson-optional) of the Endpoint API.
 
-In future the `registry` property is [planned to support](https://github.com/jspm/jspm-cli/issues/249) automated publishing workflows as well.
+In future the `registry` property is planned to support [automated publishing workflows](https://github.com/jspm/jspm-cli/issues/249) as well.
 
 Some important edge cases of this registry handling are:
 
