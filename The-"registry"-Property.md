@@ -1,6 +1,6 @@
 The goal of jspm is to enable an open and interoperable package management ecosystem.
 
-Packages loaded through jspm declare the `registry` property in their package.json, indicating which endpoint name is responsible for the package.
+Packages loaded through jspm declare the `registry` property in their package.json, indicating which endpoint name is responsible for that package.
 
 This then enables jspm to know what is meant by the `dependencies` property in the package.json. A value of `"lodash": "^3.2.0"` has meaning for the npm registry, which can very different from other registries.
 
