@@ -62,7 +62,7 @@ Read more at the CSS plugin project page - https://github.com/systemjs/plugin-cs
 
 ### Compiler Plugins
 
-Compiler plugins are plugins like [jsx](https://github.com/floatdrop/plugin-jsx) that allow you to load from other languages. These provide implementations of the `translate` hook, which makes them **buildable**.
+Compiler plugins are plugins like [jsx](https://github.com/floatdrop/plugin-jsx) (as well as json and text) allow you to load other languages into JavaScript. These provide implementations of the `translate` hook, which makes them **buildable**.
 
 That is, when using `jspm bundle` compilations will be inline automatically, and the plugin itself will not be used in production. When in development, the plugin can optionally support in-browser compilation.
 
