@@ -58,7 +58,9 @@ It is possible to run through the above prompts again at any time with `jspm ini
   
   Any npm or Github package can be installed in this way.
   
-  Most npm packages will install without any configuration necessary. Github packages may need to be configured for jspm first. [Read the guide here on configuring packages for jspm](https://github.com/jspm/registry/wiki/Configuring-Packages-for-jspm).
+  Most npm packages will install without any configuration necessary. This is because the npm endpoint applies conversion operations based on the assumption of Node require resolution making the Node and npm-style code compatible with jspm.
+
+Github packages may need to be configured for jspm first. [Read the guide here on configuring packages for jspm](https://github.com/jspm/registry/wiki/Configuring-Packages-for-jspm).
   
   All installs are saved into the package.json, so that the jspm_packages folder and configuration file can be entirely recreated with a single `jspm install` call with no arguments. This is ideal for version-controlled projects where third party packages aren't saved in the repo itself.
   
