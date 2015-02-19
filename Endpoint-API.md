@@ -74,7 +74,8 @@ Options includes:
 ```
   -> optional array of build warnings to be saved under `.jspm.error` in the package
 ```
-* Build can modify the pjson object, which is then finally saved to `.jspm.json`
+* Build can modify the pjson object, which is then finally saved to `.jspm.json`.
+* The main entry point can still be modified in the package.json.
 * Additional dependencies can be added to the package.json, in which case they will be downloaded after build.
 * Dependencies cannot be modified or removed though.
 
