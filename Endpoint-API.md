@@ -21,6 +21,7 @@ Options includes:
 * `timeouts` an object containing timeouts for hooks. Values are in seconds that will apply before an endpoint hook call is retried automatically. The endpoint hook should cancel any requests after this timeout time as their responses won't be used after that. Endpoint promise errors will also result in a retry.
   * `timeouts.lookups` used for all lookup-style hooks, default is 60 seconds.
   * `timeouts.download` used for the download hook, default is 300 seconds.
+  * `timeouts.build` used for the build hook, default is 300 seconds, with no retry.
 * `tmpDir` is a folder the endpoint can use to store temporary files. This folder persists and is shared between installs.
 * Any other options are as set from the endpoint-specific config.
 
