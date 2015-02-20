@@ -28,7 +28,7 @@ Enter jspm packages folder [./jspm_packages]:
 Enter config file path [./config.js]: 
 Configuration file config.js doesn't exist, create it? [yes]:
 Enter client baseURL (public folder URL) [/]: 
-Which ES6 transpiler would you like to use, Traceur or 6to5? [traceur]:
+Which ES6 transpiler would you like to use, Traceur or Babel? [traceur]:
 ```
 
   Sets up the package.json and configuration file.
@@ -39,7 +39,7 @@ Which ES6 transpiler would you like to use, Traceur or 6to5? [traceur]:
 * **jspm packages folder**: The folder where jspm will install external dependencies.
 * **Config file path**: The jspm config file for your application. Should be within the baseURL and checked in to version control.
 * **Client baseURL**: The URL from the browser where the public folder is hosted.
-* **Transpiler**: Change this option at any time with `jspm dl-loader --6to5`. Custom transpilation options can also be set through `to5Options` or `traceurOptions` in the jspm config file.
+* **Transpiler**: Change this option at any time with `jspm dl-loader --babel`. Custom transpilation options can also be set through `babelOptions` or `traceurOptions` in the jspm config file.
 
 If you ever need to reset any of these properties, you can modify the package.json, which will update the configuration when you next run `jspm install` or `jspm init` to refresh.
 
