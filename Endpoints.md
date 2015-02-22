@@ -75,6 +75,23 @@ Enter the hostname of your GitHub Enterprise server: mycompany.com
 Would you like to set up your GitHub credentials? [yes]: 
 ```
 
+#### Custom Endpoints
+
+Third-party endpoints are listed at https://github.com/jspm/jspm-cli/wiki/Community-Projects#endpoints.
+
+If you wish to create a custom endpoint for another type of package registry, this can be done by implementing the [Endpoint API](https://github.com/jspm/jspm-cli/wiki/Endpoint-API).
+
+The custom endpoint can be installed through npm:
+
+```
+  npm install custom-endpoint
+  jspm endpoint create myendpoint custom-endpoint
+```
+
+> If using locally-scoped jspm, then the above install is local. If using global jspm, then the above install is global.
+
+If your endpoint is general enough that it would be of value to other users please do share it for inclusion in the third-party endpoints list.
+
 ### Auto-configuring Endpoints
 
 When running on automated testing servers or for setting up other developers quickly with an endpoint environment, it is useful to have a single script that can be run to automate endpoint configuration.
