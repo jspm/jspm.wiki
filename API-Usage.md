@@ -43,13 +43,14 @@ jspm.install('jquery', 'github:components/jquery@^2.0.0')
 jspm.install('jquery', '2')
 
 // jspm install jquery --force
-jspm.install('jquery', { force: true });
+jspm.install('jquery', { force: true })
 
 // jspm install jquery@1.2.3 bootstrap --link
 jspm.install({ jquery: '1.2.3', 'bootstrap': true }, { link: true })
 
 // jspm install
-jspm.install(true)
+// reproducible install from package.json
+jspm.install(true, { lock: true })
 ```
 
 #### uninstall(name) -> Promise()
