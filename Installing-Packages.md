@@ -82,7 +82,7 @@ Arbitrary ranges `x`, `x.y`:
 
 These are the only allowed forms. A literal `x` in ranges and arbitrary version ranges (`>`) are not supported by jspm.
 
-### Requiring Package Names
+### Requiring Packages
 
 Everything you import must be directly installed into a name in your app. Even if you load a package which depends on JQuery, you still need to install Jquery manually if you want to be able to require it in your own code.
 
