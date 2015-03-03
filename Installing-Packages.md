@@ -1,5 +1,4 @@
 * [Install Variations](#install-variations)
-* [Versioning](#versioning)
 * [Reproducible Installs](#reproducible-installs)
 * [Updating Packages](#updating-packages)
 * [Inspecting Dependencies](#inspecting-dependencies)
