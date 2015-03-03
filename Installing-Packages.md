@@ -1,4 +1,5 @@
 * [Install Variations](#install-variations)
+* [Requiring Packages](#requiring-packages)
 * [Reproducible Installs](#reproducible-installs)
 * [Updating Packages](#updating-packages)
 * [Inspecting Dependencies](#inspecting-dependencies)
@@ -83,13 +84,22 @@ These are the only allowed forms. A literal `x` in ranges and arbitrary version 
 
 ### Requiring Packages
 
-Everything you import must be directly installed into a name in your app. Even if you load a package which depends on JQuery, you still need to install Jquery manually if you want to be able to require it in your own code.
+Once installed, you can require the package directly by the exact name you installed it into:
 
-This is because it is possible to use any names for dependencies in jspm without conflict because each package (including your own code), is given its own completely unique namespace for referring to dependencies.
+```
+  jspm install somepkg=github:components/jquery
+```
 
-This allows installing `jquery` and have it refer to a completely different thing that a third-party dependency may expect from a `require('jquery')` in its own code.
+```
+  require('somepkg');
+  require('somepkg/submodule'); // corresponds to /submodule.js in the package path
+```
 
-The way this is handled is through [contextual map config](https://github.com/systemjs/systemjs/wiki/Map-Configuration), which forms the bulk of the configuration file.
+It is possible to use any names for dependencies in jspm without conflict because each package (including your own code) is given its own completely unique namespace for referring to dependencies. `jquery` can refer to a completely different thing in your own code that a third-party dependency may expect from a `require('jquery')` in its own code.
+
+The way this is handled is through [SystemJS contextual map config](https://github.com/systemjs/systemjs/wiki/Map-Configuration), which forms the bulk of the configuration file.
+
+> Note everything you import must be directly installed by name into your application. Even if you load a package which depends on jQuery, you still need to install jQuery manually if you want to be able to require it in your own code.
 
 ### Reproducible Installs
 
