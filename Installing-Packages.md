@@ -82,6 +82,16 @@ Arbitrary ranges `x`, `x.y`:
 
 These are the only allowed forms. A literal `x` in ranges and arbitrary version ranges (`>`) are not supported by jspm.
 
+### Requiring Package Names
+
+Everything you import must be directly installed into a name in your app. Even if you load a package which depends on JQuery, you still need to install Jquery manually if you want to be able to require it in your own code.
+
+This is because it is possible to use any names for dependencies in jspm without conflict because each package (including your own code), is given its own completely unique namespace for referring to dependencies.
+
+This allows installing `jquery` and have it refer to a completely different thing that a third-party dependency may expect from a `require('jquery')` in its own code.
+
+The way this is handled is through [contextual map config](https://github.com/systemjs/systemjs/wiki/Map-Configuration), which forms the bulk of the configuration file.
+
 ### Reproducible Installs
 
 All install ranges are saved in the `package.json` file, with the exact version solution saved in to `config.js`. Both of these files should be checked into version control.
