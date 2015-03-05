@@ -121,7 +121,7 @@ Which will just respond with defaults to all questions asked during endpoint ins
 
 #### Travis CI
 
-To configure endpoints through TravisCI, use the [Travis CLI tool](https://github.com/travis-ci/travis.rb#installation) to encrypt the [auth token from jspm endpoint export](#auto-configuring-endpoint).
+To configure endpoints through TravisCI, use the [Travis CLI tool](https://github.com/travis-ci/travis.rb#installation) to encrypt the [auth token from jspm endpoint export](#auto-configuring-endpoints).
 
 ```
 travis encrypt 'GH_TOKEN=[AUTH_TOKEN]'
