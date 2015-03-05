@@ -75,6 +75,8 @@ Enter the hostname of your GitHub Enterprise server: mycompany.com
 Would you like to set up your GitHub credentials? [yes]: 
 ```
 
+Note that GitHub enterprise support has not been comprehensively tested, as we've had to rely on feedback and PRs from GitHub enterprise users. If there are any issues at all please post an issue and we'll work to fix these.
+
 #### Custom Endpoints
 
 Third-party endpoints are listed at https://github.com/jspm/jspm-cli/wiki/Community-Projects#endpoints.
@@ -119,7 +121,7 @@ Which will just respond with defaults to all questions asked during endpoint ins
 
 #### Travis CI
 
-To configure endpoints through TravisCI, use the [Travis CLI tool](https://github.com/travis-ci/travis.rb#installation) to encrypt the auth token:
+To configure endpoints through TravisCI, use the [Travis CLI tool](https://github.com/travis-ci/travis.rb#installation) to encrypt the [auth token from jspm endpoint export](#auto-configuring-endpoint).
 
 ```
 travis encrypt 'GH_TOKEN=[AUTH_TOKEN]'
