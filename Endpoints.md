@@ -121,7 +121,7 @@ Which will just respond with defaults to all questions asked during endpoint ins
 
 #### Travis CI
 
-To configure endpoints through TravisCI, use the [Travis CLI tool](https://github.com/travis-ci/travis.rb#installation) to encrypt the **[auth token from jspm endpoint export](#auto-configuring-endpoints)**.
+To configure endpoints through TravisCI, use the [Travis CLI tool](https://github.com/travis-ci/travis.rb#installation) to encrypt the **[JSPM_GITHUB_AUTH_TOKEN](#auto-configuring-endpoints)** from jspm endpoint export.
 
 ```
 travis encrypt 'JSPM_GITHUB_TOKEN=[JSPM_GITHUB_AUTH_TOKEN]'
@@ -136,7 +136,7 @@ env:
 
 before_install:
 - npm install -g jspm
-- jspm config endpoints.github.auth $JSPM_GITHUB_TOKEN
+- jspm config endpoints.github.auth $JSPM_GITHUB_AUTH_TOKEN
 ```
 
 ### Creating a Private Registry
