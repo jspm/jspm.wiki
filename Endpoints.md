@@ -103,11 +103,11 @@ The `jspm endpoint export` command will export the list of commands needed to re
 ```
   jspm endpoint export github
 jspm config endpoints.github.remote https://github.jspm.io
-jspm config endpoints.github.auth AUTH_TOKEN
+jspm config endpoints.github.auth JSPM_GITHUB_AUTH_TOKEN
 jspm config endpoints.github.maxRepoSize 100
 jspm config endpoints.github.handler jspm-github
 ```
-> Note that the AUTH_TOKEN above is not encrypted, and is simply a private Base64 encoding of your credentials.
+> The JSPM_GITHUB_AUTH_TOKEN above is an unencrypted Base64 encoding of the GitHub username and password or access token.
 
 These commands can then be run to easily regenerate the endpoint configuration.
 
@@ -121,10 +121,10 @@ Which will just respond with defaults to all questions asked during endpoint ins
 
 #### Travis CI
 
-To configure endpoints through TravisCI, use the [Travis CLI tool](https://github.com/travis-ci/travis.rb#installation) to encrypt the [auth token from jspm endpoint export](#auto-configuring-endpoints).
+To configure endpoints through TravisCI, use the [Travis CLI tool](https://github.com/travis-ci/travis.rb#installation) to encrypt the **[auth token from jspm endpoint export](#auto-configuring-endpoints)**.
 
 ```
-travis encrypt 'GH_TOKEN=[AUTH_TOKEN]'
+travis encrypt 'JSPM_GITHUB_TOKEN=[JSPM_GITHUB_AUTH_TOKEN]'
 ```
 
 Then include it in Travis.yml:
@@ -136,7 +136,7 @@ env:
 
 before_install:
 - npm install -g jspm
-- jspm config endpoints.github.auth $GH_TOKEN
+- jspm config endpoints.github.auth $JSPM_GITHUB_TOKEN
 ```
 
 ### Creating a Private Registry
