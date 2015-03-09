@@ -1,13 +1,28 @@
 Code published for jspm can fall into two main scenarios:
 
 * [Writing a library for consumption in jspm and other environments](#writing-a-library-for-consumption-in-jspm-and-other-environments)
+* [Publishing ES6 to npm](#publishing-es6-to-npm)
 * [Writing a library or application for usage just with jspm](#writing-a-library-or-application-for-usage-just-with-jspm)
+
 
 ### Writing a library for consumption in jspm and other environments
 
 This is the common case if you're writing a piece of utility code that you want to be available to as many users as possible.
 
-Currently the best option here is to write a package in the npm-style with npm-style dependencies and publish that package to npm. You can then test against the jspm environment and if necessary add any custom [jspm config properties](https://github.com/jspm/registry/wiki/Configuring-Packages-for-jspm) that may be needed to make it work in jspm, but the primary environment and publishing target is npm.
+Currently the best option here is to write a package in the npm-style with npm-style dependencies and **publish that package to npm**. You can then test against the jspm environment and if necessary add any custom [jspm config properties](https://github.com/jspm/registry/wiki/Configuring-Packages-for-jspm) that may be needed to make it work in jspm, but the primary environment and publishing target is npm.
+
+### Publishing jspm-style packages to npm
+
+This is not advised. But if you really want to use npm for jspm-style code, make sure to add the following properties to your package.json:
+
+```json
+{
+  "registry": "jspm",
+  "format": "es6"
+}
+```
+
+Then you can publish ES6 (or use other formats too) and jspm-style dependencies in your package.json fine on npm. You can choose to wrap the above with a `jspm` property as you wish.
 
 ### Writing a library or application for usage just with jspm
 
