@@ -1,7 +1,7 @@
 Code published for jspm can fall into two main scenarios:
 
 * [Writing a library for consumption in jspm and other environments](#writing-a-library-for-consumption-in-jspm-and-other-environments)
-* [Publishing ES6 to npm](#publishing-es6-to-npm)
+* [Publishing jspm-style packages to npm](#publishing-es6-to-npm)
 * [Writing a library or application for usage just with jspm](#writing-a-library-or-application-for-usage-just-with-jspm)
 
 
@@ -13,7 +13,9 @@ Currently the best option here is to write a package in the npm-style with npm-s
 
 ### Publishing jspm-style packages to npm
 
-This is not advised. But if you really want to use npm for jspm-style code, make sure to add the following properties to your package.json:
+> This approach is not recommended.
+
+If you really want to use npm for jspm-style code, make sure to add the following properties to your package.json:
 
 ```json
 {
