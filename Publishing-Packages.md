@@ -106,7 +106,7 @@ Because this package will only be available for jspm users, we can also write al
 Publishing this package under a `v0.1.0` version tag to GitHub then allows users to easily load this component with:
 
 ```
-  jspm install github:my/react-component@0.1.0
+  jspm install react-component=github:my/react-component@0.1.0
 
 ok   Installed react-component as github:my/react-component@0.1.0 (0.1.0)
 ```
