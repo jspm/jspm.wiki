@@ -43,7 +43,7 @@ For this workflow, it is advisable to publish your code to GitHub, and tagging s
   git push origin v0.1.0
 ```
 
-With the above, you can be publishing ES6 directly, or any other module format, and taking advantage of all jspm features.
+With the above, you can publish ES6 directly, or any other module format, and take advantage of all jspm features.
 
 That is all you need to do to make your package installable by anyone with `jspm install github:user/repo@0.1.0`.
 
