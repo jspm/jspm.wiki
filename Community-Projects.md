@@ -16,7 +16,8 @@
 ## Endpoints
 
 * [jspm-git](https://github.com/Orbs/jspm-git) - Generic endpoint for Git repositories
-* [jspm-bower](https://github.com/matthewp/jspm-bower) - Endpoint for Bower repositories (outdated?)
+* [jspm-bower-endpoint](https://www.npmjs.org/package/jspm-bower-endpoint) Endpoint for Bower repositories (current)
+* [jspm-bower](https://github.com/matthewp/jspm-bower) - Endpoint for Bower repositories (outdated)
 
 ## Plugins
 
