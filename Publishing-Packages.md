@@ -47,7 +47,7 @@ For this workflow, it is advisable to publish your code to GitHub, and tagging s
   git push origin v0.1.0
 ```
 
-With the above, you can publish ES6 directly, or any other module format, and take advantage of all jspm features.
+With the above, you can publish ES6 directly (not recommended until uglify supports ES6), or any other module format, and take advantage of all jspm features.
 
 That is all you need to do to make your package installable by anyone with `jspm install github:user/repo@0.1.0`.
 
@@ -59,6 +59,7 @@ It is advisable to ensure the following package.json properties are set when pub
 * `directories.lib`: A subdirectory to install your package from, all other directories and files are then ignored and paths are relative to this folder.
 * `main`: The main entry point for your package. If using a `directories.lib` the main is relative to this folder.
 * `registry`: Typically set this to `jspm` as the registry you have written your package for.
+* `jspm.dependencies`: jspm-style dependencies for your project.
 
 Further information about package.json configuration can be [read at the configuration guide](https://github.com/jspm/registry/wiki/Configuring-Packages-for-jspm).
 
