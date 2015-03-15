@@ -13,14 +13,18 @@ Currently the best option here is to write a package in the npm-style with npm-s
 
 ### Publishing jspm-style packages to npm
 
-> This approach is not recommended.
+> This approach is not recommended, use github instead.
 
 If you really want to use npm for jspm-style code, make sure to add the following properties to your package.json:
 
 ```json
 {
   "registry": "jspm",
-  "format": "es6"
+  "format": "es6",
+  "jspm": {
+    "dependencies": {
+    }
+  }
 }
 ```
 
