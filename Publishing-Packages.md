@@ -1,4 +1,4 @@
-Code published for jspm can fall into two main scenarios:
+Code published for jspm can fall into three main scenarios:
 
 * [Writing a library for consumption in jspm and other environments](#writing-a-library-for-consumption-in-jspm-and-other-environments)
 * [Publishing jspm-style packages to npm](#publishing-es6-to-npm)
