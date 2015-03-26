@@ -1,29 +1,29 @@
-jspm delegates all specific repository operations including lookups, downloads and build operations to endpoint modules.
+jspm delegates all specific repository operations including lookups, downloads and build operations to registry modules.
 
-For example, the [Registry endpoint](https://github.com/jspm/registry-endpoint), [GitHub endpoint](https://github.com/jspm/github/), or [npm endpoint](https://github.com/jspm/npm).
+For example, the [jspm registry](https://github.com/jspm/registry-endpoint), [GitHub registry](https://github.com/jspm/github/), or [npm registry](https://github.com/jspm/npm).
 
-Custom endpoints can be easily created by exporting a new package following this Endpoint API.
+Custom registries can be easily created by exporting a new package following this Registry API.
 
 Please do ask questions or create suggestions to help make this documentation better.
 
-# Endpoint API Version 1.5
+# Registry API Version 1.5
 
 ### Constructor
 
 ```
-  new Endpoint(options, ui)
+  new Registry(options, ui)
 ```
 
 Options includes:
 
-* `apiVersion` is the current endpoint API version string of the form `MAJOR`.`MINOR` (patch versions are not applicable to an API since all changes are public API changes).
-* `versionString` represents the minor and major version of the endpoint, which is used in the caching hash of packages. This can be altered and written to the instance allowing for custom endpoint cache invalidation - `this.versionString = options.versionString + '.53'`.
-* `timeouts` an object containing timeouts for hooks. Values are in seconds that will apply before an endpoint hook call is retried automatically. The endpoint hook should cancel any requests after this timeout time as their responses won't be used after that. Endpoint promise errors will also result in a retry.
+* `apiVersion` is the current registry API version string of the form `MAJOR`.`MINOR` (patch versions are not applicable to an API since all changes are public API changes).
+* `versionString` represents the minor and major version of the registry package, which is used in the caching hash of packages. This can be altered and written to the instance allowing for custom registry cache invalidation - `this.versionString = options.versionString + '.53'`.
+* `timeouts` an object containing timeouts for hooks. Values are in seconds that will apply before a registry hook call is retried automatically. The registry hook should cancel any requests after this timeout time as their responses won't be used after that. Registry promise errors will also result in a retry.
   * `timeouts.lookups` used for all lookup-style hooks, default is 60 seconds.
   * `timeouts.download` used for the download hook, default is 300 seconds.
   * `timeouts.build` used for the build hook, default is 300 seconds, with no retry.
-* `tmpDir` is a folder the endpoint can use to store temporary files. This folder persists and is shared between installs.
-* Any other options are as set from the endpoint-specific config.
+* `tmpDir` is a folder the registry can use to store temporary files. This folder persists and is shared between installs.
+* Any other options are as set from the registry-specific config.
 
 ### Methods
 
@@ -66,7 +66,7 @@ Options includes:
 ```
 
 * Used to apply modification operations to the package.json file prior to build operations.
-* Called before reading dependencies, allowing for endpoint-specific custom dependency formats to be converted into jspm-form here.
+* Called before reading dependencies, allowing for registry-specific custom dependency formats to be converted into jspm-form here.
 * This function, as well as the build, are separated from the transport implementations to enable linking workflows.
 * Package.json provided already has overrides added, and the `jspm` property applied as an override. The `jspm` property containing the override that was applied is still provided.
 
@@ -79,25 +79,25 @@ Options includes:
 * Additional dependencies can be added to the package.json, in which case they will be downloaded after build.
 * Dependencies cannot be modified or removed though.
 
-#### getOverride(endpoint, packageName, versionRange, override)
+#### getOverride(registry, packageName, versionRange, override)
 
 ```
   -> override
 ```
 
-* **For the registry endpoint only.**
-* The registry endpoint can also provide overrides for all packages for all other endpoints, as well as the locate hook which allows the registry locating.
-* It is configured through `jspm config registry registryEndpointName`.
+* **For the default registry only (jspm registry).**
+* The registry can also provide overrides for all packages for all other registries, as well as the locate hook which allows the registry locating.
+* It is configured through `jspm config defaultRegistry registryName`.
 
 #### static packageFormat
 
-A regular expression that can be used to verify a package path for the endpoint.
+A regular expression that can be used to verify a package path for the registry.
 
 For example, for the path `github:components/jquery@1.2.3/some/path`, it should be able to match `components/jquery@1.2.3/some/path`.
 
 If using capturing groups, the first capturing group should return the package name part (`components/jquery@1.2.3`). If not using capturing groups, the regular expression should match just this package name part. This is used by jspm to be able to separate the package name from the subpath.
 
-For example, both `/^[^\/]+\/[^\/]+/` and `/(^[^\/]+\/[^\/]+)(\/.+)?/` would be valid for the GitHub endpoint.
+For example, both `/^[^\/]+\/[^\/]+/` and `/(^[^\/]+\/[^\/]+)(\/.+)?/` would be valid for the GitHub registry.
 
 If a package does not pass this format regular expression, an error will be thrown.
 
