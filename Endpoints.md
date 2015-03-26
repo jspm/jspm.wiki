@@ -107,7 +107,7 @@ jspm config endpoints.github.auth JSPM_GITHUB_AUTH_TOKEN
 jspm config endpoints.github.maxRepoSize 100
 jspm config endpoints.github.handler jspm-github
 ```
-> The JSPM_GITHUB_AUTH_TOKEN above is an unencrypted Base64 encoding of the GitHub username and password or access token. The access token does not need any special scopes.
+> The JSPM_GITHUB_AUTH_TOKEN above is an unencrypted Base64 encoding of the GitHub username and *password* or *access token*. The access token does not need any special scopes.
 
 These commands can then be run to easily regenerate the endpoint configuration.
 
