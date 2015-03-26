@@ -58,7 +58,7 @@ This can equally be written:
   jspm install jquery=2.1.0
 ```
 
-Any version tag or branch can be installed this way for GitHub and npm. Commit-based installs are not supported for the GitHub endpoint currently.
+Any version tag or branch can be installed this way for GitHub and npm. Commit-based installs are not supported for the GitHub registry currently.
 
 Install a version range with - 
 
@@ -145,12 +145,12 @@ To inspect all installed dependencies use `jspm inspect`:
                      npm:process 0.10.0
                         npm:util 0.10.3
      
-  To inspect individual package constraints, use jspm inspect endpoint:name.
+  To inspect individual package constraints, use jspm inspect registry:name.
 ```
 
 You can inspect just forks with `jspm inspect --forks` or `jspm inspect -f`
 
-To see the install constraints for a given dependency use `jspm inspect endpoint:name`:
+To see the install constraints for a given dependency use `jspm inspect registry:name`:
 
 ```
   jspm inspect npm:util
@@ -170,7 +170,7 @@ It is fine to change dependency versions of dependencies within the `config.js` 
 If there is a scenario where you want all versions of a package to resolve to exactly a given version, you can use `resolve --only`:
 
 ```
-  jspm resolve --only endpoint:package@version
+  jspm resolve --only registry:package@version
 ```
 
 This will ensure that the version solution given is used in all constraints, regardless of whether those constraints are broken.
@@ -197,7 +197,7 @@ Run `jspm clean` at any time to perform this same clearing operation.
 
 Use `-o` or `--override` to force-set the package override for a package that needs extra configuration. See https://github.com/jspm/registry#testing-package-overrides.
 
-Use `-f` or `--force` with the install command to ensure the cache is completely refreshed for all installs. Usually this is unnecessary but can be useful if you've made manual edits or have patched endpoint code.
+Use `-f` or `--force` with the install command to ensure the cache is completely refreshed for all installs. Usually this is unnecessary but can be useful if you've made manual edits or have patched registry endpoint code.
 
 ### Resolution Algorithm
 
