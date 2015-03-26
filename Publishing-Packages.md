@@ -21,7 +21,7 @@ If you really want to use npm for jspm-style code, set the `jspmNodeConversion` 
 ```json
 {
   "jspm": {
-    "jspmNodeConversion": "false",
+    "jspmNodeConversion": false,
     "format": "es6",
     "dependencies": {
     }
