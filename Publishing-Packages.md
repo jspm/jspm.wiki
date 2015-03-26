@@ -16,13 +16,13 @@ Currently the best option for this scenario is to write a package in the npm-sty
 
 > This approach is not recommended, use the [Writing a library or application for usage just with jspm](#writing-a-library-or-application-for-usage-just-with-jspm) scenario instead.
 
-If you really want to use npm for jspm-style code, make sure to add the following properties to your package.json:
+If you really want to use npm for jspm-style code, set the `jspmNodeConversion` property to false in the package.json. This will disable the usual operations that attempt to convert from Node and npm style code into jspm-compatible code:
 
 ```json
 {
-  "registry": "jspm",
-  "format": "es6",
   "jspm": {
+    "jspmNodeConversion": "false",
+    "format": "es6",
     "dependencies": {
     }
   }
@@ -37,7 +37,7 @@ In this scenario, you're writing a library or application that is specifically t
 
 * Using jspm plugins
 * Supporting multi-format module loading
-* Supporting dependencies from multiple endpoints
+* Supporting dependencies from multiple registries
 * Lazy-loading with `System.import`
 * Building on top of jspm API features
 
