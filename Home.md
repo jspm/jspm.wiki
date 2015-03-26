@@ -5,7 +5,7 @@
 * [Plugins](https://github.com/jspm/jspm-cli/wiki/Plugins)
 * [Production Workflows](https://github.com/jspm/jspm-cli/wiki/Production-Workflows)
 * [Publishing Packages](https://github.com/jspm/jspm-cli/wiki/Publishing-Packages)
-* [Endpoints](https://github.com/jspm/jspm-cli/wiki/Endpoints)
+* [Registries](https://github.com/jspm/jspm-cli/wiki/Registries)
 * [Linking](https://github.com/jspm/jspm-cli/wiki/Linking)
 
 ### Advanced Documentation
