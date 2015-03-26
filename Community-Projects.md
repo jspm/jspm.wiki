@@ -14,11 +14,10 @@
 
 * [Karma-jspm](https://github.com/Workiva/karma-jspm) - Karma support for jspm
 
-## Endpoints
+## Registries
 
-* [jspm-git](https://github.com/Orbs/jspm-git) - Generic endpoint for Git repositories
-* [jspm-bower-endpoint](https://www.npmjs.org/package/jspm-bower-endpoint) Endpoint for Bower repositories (current)
-* [jspm-bower](https://github.com/matthewp/jspm-bower) - Endpoint for Bower repositories (outdated)
+* [jspm-git](https://github.com/Orbs/jspm-git) - Generic registry for Git repositories
+* [jspm-bower-endpoint](https://www.npmjs.org/package/jspm-bower-endpoint) Bower registry (current)
 
 ## Plugins
 
