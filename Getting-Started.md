@@ -23,7 +23,6 @@ Create a new project configuration:
 Package.json file does not exist, create it? [yes]: 
 Would you like jspm to prefix the jspm package.json properties under jspm? [yes]: 
 Enter server baseURL (public folder path) [.]: 
-Enter project code folder [./]: lib
 Enter jspm packages folder [./jspm_packages]: 
 Enter config file path [./config.js]: 
 Configuration file config.js doesn't exist, create it? [yes]:
@@ -35,7 +34,6 @@ Which ES6 transpiler would you like to use, Traceur or Babel? [traceur]:
   Note `jspm init` happens automatically if you try installing into an empty project too.
 
 * **baseURL**: This should be set to the public folder where your server will serve from, relative to the package.json file. _Defaults to the package.json folder itself._
-* **Project code folder**: The folder to use when the package is installed into another app.
 * **jspm packages folder**: The folder where jspm will install external dependencies.
 * **Config file path**: The jspm config file for your application. Should be within the baseURL and checked in to version control.
 * **Client baseURL**: The URL from the browser where the public folder is hosted.
@@ -58,7 +56,7 @@ It is possible to run through the above prompts again at any time with `jspm ini
   
   Any npm or Github package can be installed in this way.
   
-  Most npm packages will install without any configuration necessary. This is because the npm endpoint applies conversion operations based on the assumption of Node require resolution making the Node and npm-style code compatible with jspm.
+  Most npm packages will install without any configuration necessary. This is because the npm registry endpoint applies conversion operations based on the assumption of Node require resolution making the Node and npm-style code compatible with jspm.
 
 Github packages may need to be configured for jspm first. [Read the guide here on configuring packages for jspm](https://github.com/jspm/registry/wiki/Configuring-Packages-for-jspm).
   
