@@ -47,6 +47,8 @@ The linked package will be symlinked into `jspm_packages`, and its dependencies 
 
 If linking packages that depend on eachother, start with the lowest in the dependency tree first.
 
+> If the package doesn't yet belong to a registry, it is also possible to link into the jspm registry itself with a name like `jspm link jspm:mypkg@dev`. Then this can be installed with `jspm install --link mypkg@dev`.
+
 ### 3. Use `jspm install --unlink` to replace a linked install with the published package
 
 ```
