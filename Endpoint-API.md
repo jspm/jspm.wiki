@@ -1,0 +1,1 @@
+Moved to https://github.com/jspm/jspm-cli/wiki/Registry-API.
