@@ -34,8 +34,6 @@ Note that bundles also support compiling ES6 code.
 
 Creates a file `build.js` containing `app/main` and `moment` and all their dependencies, excluding `react` and all its dependencies.
 
-Bundle commonality is currently in development here - https://github.com/jspm/jspm-cli/issues/133.
-
 #### Loading a bundle automatically (inject)
 
 If you don't want to include the bundle with a script tag, but rather load it only when it is needed, we can do:
