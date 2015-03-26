@@ -2,7 +2,7 @@ When developing multiple packages locally, `jspm link` allows these local packag
 
 > There are some differences to standard linking workflows when linking with jspm, so its advisable to read these notes carefully.
 
-Linked packages are linked into a full endpoint, package and version name like `github:my/repo@dev`. Ideally this is the endpoint name that will be published so that linked packages can be replaced with their published counterparts easily.
+Linked packages are linked into a full registry, package and version name like `github:my/repo@dev`. Ideally this is the registry name that will be published so that linked packages can be replaced with their published counterparts easily.
 
 ### 1. Use `jspm link` to add a package to the global link cache
 
@@ -12,7 +12,21 @@ Linked packages are linked into a full endpoint, package and version name like `
 ok   Package linked.
 ```
 
-Note that because endpoints apply arbitrary build operations to packages, and jspm also does some build operations, every code change to the local package requires `jspm link` be run again from that folder. A watch task could be set up to manage this, an issue for creating this project is being tracked at https://github.com/jspm/jspm-cli/issues/481.
+If you include the `name`, `registry` and `version` properties in the package.json, we don't need to provide the name when using `jspm link`:
+
+```json
+{
+  "name": "my/repo",
+  "version": "dev",
+  "registry": "github"
+}
+```
+```
+  jspm link
+ok   Package linked.
+```
+
+Note that because registries apply arbitrary build operations to packages, and jspm also does some build operations, every code change to the local package requires `jspm link` be run again from that folder. A watch task could be set up to manage this, an issue for creating this project is being tracked at https://github.com/jspm/jspm-cli/issues/481.
 
 When linking over an existing package, jspm will ask to confirm the relink. Because this is a common workflow, it is advisable to use:
 
