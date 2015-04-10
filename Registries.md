@@ -87,7 +87,7 @@ The custom registry can be installed through npm:
 
 ```
   npm install custom-registry
-  jspm endpoint create myregistry custom-registry
+  jspm registry create myregistry custom-registry
 ```
 
 > If using locally-scoped jspm, then the above install is local. If using global jspm, then the above install is global.
