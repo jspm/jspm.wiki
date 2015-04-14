@@ -14,6 +14,9 @@
 
 * [Karma-jspm](https://github.com/Workiva/karma-jspm) - Karma support for jspm
 
+## Useful Tools
+* [jspm-linker](https://github.com/NervosaX/jspm-linker) - Helper CLI for managing multiple linked jspm modules
+
 ## Registries
 
 * [jspm-git](https://github.com/Orbs/jspm-git) - Generic registry for Git repositories
