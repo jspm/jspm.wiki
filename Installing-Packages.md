@@ -87,12 +87,23 @@ These are the only allowed forms. A literal `x` in ranges and arbitrary version 
 Once installed, you can require the package directly by the exact name you installed it into:
 
 ```
-  jspm install somepkg=github:components/jquery
+  jspm install github:components/jquery
 ```
 
 ```
-  require('somepkg');
-  require('somepkg/submodule'); // corresponds to /submodule.js in the package path
+  require('components/jquery');
+  require('components/jquery/submodule'); // corresponds to /submodule.js in the package path
+```
+
+Alternatively, we could have aliased jquery on install:
+
+```
+  jspm install jquery=github:components/jquery
+```
+
+```
+  require('jquery');
+  require('jquery/submodule');
 ```
 
 It is possible to use any names for dependencies in jspm without conflict because each package (including your own code) is given its own completely unique namespace for referring to dependencies. `jquery` can refer to a completely different thing in your own code that a third-party dependency may expect from a `require('jquery')` in its own code.
