@@ -17,7 +17,7 @@
 
 ### Third-party projects, documentation and other resources
 
-* [Resources](https://github.com/jspm/jspm-cli/wiki/Resources)
+* [Third-Party Resources](https://github.com/jspm/jspm-cli/wiki/Third-Party-Resources)
 
 ### Other
 
