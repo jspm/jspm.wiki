@@ -15,7 +15,10 @@
 * [API Usage](https://github.com/jspm/jspm-cli/wiki/API-Usage)
 * [Registry API](https://github.com/jspm/jspm-cli/wiki/Registry-API)
 
+### Third-part projects, documentation and other resources
+
+* [Resources](https://github.com/jspm/jspm-cli/wiki/Resources)
+
 ### Other
 
 * [Contributors' Guide](https://github.com/jspm/jspm-cli/wiki/Contributors%27-Guide)
-* [Community Projects](https://github.com/jspm/jspm-cli/wiki/Community-Projects)
