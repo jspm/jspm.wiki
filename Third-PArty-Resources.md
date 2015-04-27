@@ -2,6 +2,10 @@
 
 * [Aurelia](http://aurelia.io/)
 
+## Presentations
+
+* [jspm & ES6 - A frontend dev workflow](https://n-fuse.github.io/js-dev-workflow-presentation/#1)
+
 ## Starter Projects
 
 * [React Starter Repo](https://github.com/tinkertrain/jspm-react)
@@ -9,6 +13,7 @@
 * [Foundation on Express starter template](https://github.com/lyphtec/express-foundation-template)
 * [SystemJS + Angular + React + ES6 Seed](https://github.com/lookfirst/systemjs-seed) by [Jon Stevens](https://github.com/lookfirst)
 * [SystemJS + Angular Material Start](https://github.com/lookfirst/systemjs-material-start) by [Jon Stevens](https://github.com/lookfirst)
+* [jspm Ember Playground](https://github.com/OrKoN/jspm-ember-playground)
 
 ## Test Integration
 
@@ -30,4 +35,4 @@ The list of plugins that can be installed is also maintained at the top of the r
 
 ## Articles
 
-TODO
+* [Custom Build Workflows using Ember and jspm](http://js-for.ninja/custom-ember-dev-workflow-using-jspm.html)
