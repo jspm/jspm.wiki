@@ -1,26 +1,16 @@
 Help with the jspm project is incredibly welcome.
 
-Do be mindful to post the right topic in the right place:
+### Contributions
 
-* Issue queues are for possible bugs, documentation issues or clarifications and project feature implementation details.
-* Please post open questions and support requests to the [Google Group](https://groups.google.com/group/jspm-io) or [chat room](https://gitter.im/jspm/jspm).
-* Help configuring libraries for jspm is provided at the [registry repo issue queue](https://github.com/jspm/registry/issues).
+We run a Waffle board at https://waffle.io/jspm/jspm-cli, which has three columns for the main labels we use on GitHub:
 
-Assistance with the above channels, or sharing knowledge about the project in general is a massive contribution in itself.
+* Documentation
+* Features
+* Bugs
 
-Feel free to link any posts, articles, frameworks or utility libraries that you write in the [Community Projects page](https://github.com/jspm/jspm-cli/wiki/Community-Projects).
+**If you are interested in contributing to one of these, please post a comment on the relevant issue before starting work or sending a PR. It is important to ensure that effort isn't wasted and that the implementation details are clear first.**
 
-### Issues Seeking Contributions
-
-The `contributions welcome` label is used on all issues not currently assigned to anyone in jspm and related projects.
-
-Quick links to these issues are:
-* [jspm](https://github.com/jspm/jspm-cli/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
-* [jspm-npm](https://github.com/jspm/npm/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
-* [jspm-github](https://github.com/jspm/github/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
-* [SystemJS Builder](https://github.com/systemjs/builder/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
-* [SystemJS](https://github.com/systemjs/systemjs/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
-* [ES6 Module Loader](https://github.com/ModuleLoader/es6-module-loader/issues?q=is%3Aopen+is%3Aissue+label%3A"contributions+welcome")
+We'll then mark the issue as in progress and that the task is assigned to you. If you then stop working on the issue, please let us know so we can unassign the issue.
 
 ### Configuring jspm for Development
 
