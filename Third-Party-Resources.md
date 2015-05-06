@@ -36,3 +36,4 @@ The list of plugins that can be installed is also maintained at the top of the r
 ## Articles
 
 * [Custom Build Workflows using Ember and jspm](http://js-for.ninja/custom-ember-dev-workflow-using-jspm.html)
+* [How to Use SystemJS Hooks for Building a Production Version of Your  App](http://js-for.ninja/how-to-use-systemjs-hooks-during-the-build-buildsfx-processes.html)
