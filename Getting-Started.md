@@ -1,7 +1,7 @@
 ### 1. Install jspm CLI:
 
   ```
-    npm install jspm -g
+    npm install jspm/jspm-cli -g
   ```
 
 ### 2. Create a project:
