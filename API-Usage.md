@@ -21,6 +21,10 @@ Sets the directory where the jspm `package.json` file for the package being acte
 
 Call this function to set custom configuration above and beyond that already in the `config.js` file for the project.
 
+#### dlLoader -> Promise()
+
+Downloads the loader files if needed.
+
 #### normalize(name, parentName) -> Promise(normalized)
 
 Perform normalization of a module name within the jspm project.
