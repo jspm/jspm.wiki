@@ -6,7 +6,7 @@ Custom registries can be easily created by exporting a new package following thi
 
 Please do ask questions or create suggestions to help make this documentation better.
 
-# Registry API Version 1.5
+# Registry API Version 1.6
 
 ### Constructor
 
@@ -24,6 +24,18 @@ Options includes:
   * `timeouts.build` used for the build hook, default is 300 seconds, with no retry.
 * `tmpDir` is a folder the registry can use to store temporary files. This folder persists and is shared between installs.
 * Any other options are as set from the registry-specific config.
+
+### Error Handling
+
+All hooks can reject with an error. By default all errors are assumed terminal and will abort the entire install.
+
+#### Retriable Errors
+
+Network errors that are retriable can be indicated by setting `e.retriable = true`, in which case the hook that failed will be re-called up to the limit.
+
+#### Configuration Errors
+
+Errors that are due to authentication and server configuration can be indicated via `e.config = true`. In these cases, the endpoint will run through reconfiguration before being initialized again with the new configuration for a retry.
 
 ### Methods
 
