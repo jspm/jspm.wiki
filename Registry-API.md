@@ -45,7 +45,7 @@ Errors that are due to authentication and server configuration can be indicated 
   -> Promise { notfound: true } / { redirect: 'new:package' } / undefined
 ```
 
-#### lookup (packageName)
+#### lookup.asdf[ (packageName)
 ```
   -> Promise { notfound: true }
    / { versions: { 
