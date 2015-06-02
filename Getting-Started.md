@@ -85,8 +85,6 @@ We can now write into our `lib` folder code that loads our dependencies, in any 
     bootstrap();
   ```
 
-**Note**: If you're not importing any ES6 module, make sure you have ```"format es6"``` on the top of your file, so jspm can transpile it correctly.
-
 ### 5. Run the code
 
 In an HTML page include the automatically downloaded SystemJS loader along with the config file, then import our application main entry point:
