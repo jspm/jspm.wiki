@@ -16,7 +16,7 @@ Currently the best option for this scenario is to write a package in the npm-sty
 
 > This approach is not recommended, use the [Writing a library or application for usage just with jspm](#writing-a-library-or-application-for-usage-just-with-jspm) scenario instead.
 
-If you really want to use npm for jspm-style code, set the `jspmNodeConversion` property to false in the package.json. This will disable the usual operations that attempt to convert from Node and npm style code into jspm-compatible code:
+If you really want to use npm for jspm-style code, either set the `jspmNodeConversion` property to false in the package.json or set the `registry` property to `jspm` or `github`. This will disable the usual operations that attempt to convert from Node and npm style code into jspm-compatible code:
 
 ```json
 {
