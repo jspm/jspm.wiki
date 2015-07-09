@@ -2,6 +2,7 @@
 
 The primary development goals are currently refactoring towards API convergence and stability and improving test coverage.
 
+
 New features are not a priority currently - if you really need new features that are not being prioritised, contributions or feature sponsorship are welcome to fast-track this work.
 
 The dates included below are complete guesses as to a rough idea of the timescales, and are by no means guaranteed.
@@ -15,5 +16,5 @@ The dates included below are complete guesses as to a rough idea of the timescal
 * CDN will be refactored to use this new package configuration system, and move to using jsDelivr for maximum performance.
 
 ### 0.18 Release (November / December 2015)
-* Run transpilers as plugins
-* Update jspm workflows to handle this
+* Run transpilers as plugins, updating jspm workflows to handle this
+* TBD
