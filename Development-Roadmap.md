@@ -1,0 +1,16 @@
+# JSPM Development Roadmap
+
+The primary development goals are currently refactoring towards API convergence and stability over features and improving test coverage.
+
+If you really need new features that are not being prioritised, contributions or feature sponsorship are welcome to fast-track this work.
+
+### 0.17 Release (September / October 2015)
+* Upgrade jspm to the new SystemJS [package configuration](https://github.com/systemjs/systemjs/blob/master/docs/config-api.md#packages) system and disable defaultJSExtensions.
+* Package configurations will be included in place of the main entry point files.
+* npm and GitHub build layers will populate package configuration entirely instead of manipulating files. As a consequence linking workflows will no longer require continues relinks to update.
+* jspm will build SystemJS itself, with a new extension to auto-fetch the package configuration file.
+* CDN will be updated to use this new package configuration system, and as this is a breaking CDN change will move to new jsDelivr URLs.
+
+### 0.18 Release (November / December 2015)
+* Run transpilers as plugins
+* Update jspm workflows to handle this
