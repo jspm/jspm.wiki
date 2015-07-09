@@ -9,7 +9,7 @@ If you really need new features that are not being prioritised, contributions or
 * Package configurations will be included in place of the main entry point files.
 * npm and GitHub build layers will populate package configuration entirely instead of manipulating files. As a consequence linking workflows will no longer require continues relinks to update.
 * jspm will build SystemJS itself, with a new extension to auto-fetch the package configuration file.
-* CDN will be refactored to use this new package configuration system, and as this is a breaking CDN change will move to new jsDelivr URLs.
+* CDN will be refactored to use this new package configuration system, and move to using jsDelivr for maximum performance.
 
 ### 0.18 Release (November / December 2015)
 * Run transpilers as plugins
