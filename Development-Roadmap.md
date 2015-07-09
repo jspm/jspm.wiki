@@ -1,8 +1,8 @@
 # JSPM Development Roadmap
 
-The primary development goals are currently refactoring towards API convergence and stability over features and improving test coverage.
+The primary development goals are currently refactoring towards API convergence and stability and improving test coverage.
 
-If you really need new features that are not being prioritised, contributions or feature sponsorship are welcome to fast-track this work.
+New features are not a priority currently - if you really need new features that are not being prioritised, contributions or feature sponsorship are welcome to fast-track this work.
 
 The dates included below are complete guesses as to a rough idea of the timescales, and are by no means guaranteed.
 
