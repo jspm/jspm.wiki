@@ -1,6 +1,6 @@
 # JSPM Development Roadmap
 
-The primary development goals are currently refactoring towards API convergence and stability, and in the process improving test coverage and documentation. This includes continuing to track module loader specification work in SystemJS.
+The primary development goals are currently refactoring towards API convergence and stability, and in the process improving test coverage and documentation.
 
 New features are not a priority currently - if you really need new features that are not being prioritised, contributions or feature sponsorship are welcome to fast-track this work.
 
