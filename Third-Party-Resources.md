@@ -17,6 +17,7 @@
 
 ## Test Integration
 
+* [jspm mocha example](https://github.com/curran/jspm-mocha-example)
 * [Karma-jspm](https://github.com/Workiva/karma-jspm) - Karma support for jspm
 
 ## Useful Tools
