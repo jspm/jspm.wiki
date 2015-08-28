@@ -24,6 +24,7 @@
 * [jspm config test](https://github.com/Munter/jspm-config-test) - Test if packages are configured from the command line.
 * [bower-to-jspm](https://github.com/Munter/bower-to-jspm) - Tool to assist with migrating Bower projects to jspm.
 * [jspm-linker](https://github.com/NervosaX/jspm-linker) - Helper CLI for managing multiple linked jspm modules
+* [sass-jspm-importer](https://github.com/idcware/node-sass-jspm-importer) - Sass importer implementing jspm's module resolution
 
 ## Registries
 
