@@ -8,6 +8,7 @@
 
 ## Starter Projects
 
+* [Vanilla ES6 & jspm, comprehensive starter project with optimized dev, test and production workflows](https://github.com/topheman/vanilla-es6-jspm)
 * [React Starter Repo](https://github.com/tinkertrain/jspm-react)
 * [Yeoman Generator for a jspm library](https://github.com/djindjic/generator-jspm-lib)
 * [Foundation on Express starter template](https://github.com/lyphtec/express-foundation-template)
