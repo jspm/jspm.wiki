@@ -1,3 +1,5 @@
+> Feel free to add projects to this page
+
 ## Frameworks
 
 * [Aurelia](http://aurelia.io/)
