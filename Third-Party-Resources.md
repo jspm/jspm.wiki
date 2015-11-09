@@ -39,7 +39,6 @@
 ## Registries
 
 * [jspm-git](https://github.com/Orbs/jspm-git) - Generic registry for Git repositories
-* [jspm-bower-endpoint](https://www.npmjs.org/package/jspm-bower-endpoint) Bower registry (current)
 
 ## Plugins
 
