@@ -39,6 +39,7 @@
 ## Registries
 
 * [jspm-git](https://github.com/Orbs/jspm-git) - Generic registry for Git repositories
+* [jspm-p4](https://github.com/unional/jspm-p4) - Registry for Perforce
 
 ## Plugins
 
