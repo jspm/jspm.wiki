@@ -28,6 +28,7 @@
 
 * [jspm mocha example](https://github.com/curran/jspm-mocha-example)
 * [Karma-jspm](https://github.com/Workiva/karma-jspm) - Karma support for jspm
+* [jspm-testem](https://github.com/OrKoN/jspm-testem)
 
 ## Miscellaneous Tools
 * [jspm config test](https://github.com/Munter/jspm-config-test) - Test if packages are configured from the command line.
