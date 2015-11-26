@@ -1,1 +1,1 @@
-fdg
+The getting started guide now lives in the [docs section of the repository](https://github.com/jspm/jspm-cli/blob/master/docs/getting-started.md).
