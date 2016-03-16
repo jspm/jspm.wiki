@@ -20,6 +20,7 @@
 * [React Starter Repo](https://github.com/tinkertrain/jspm-react)
 * [Yeoman Generator for a jspm library](https://github.com/djindjic/generator-jspm-lib)
 * [Foundation on Express starter template](https://github.com/lyphtec/express-foundation-template)
+* [SystemJS + Angular 1.x + ES6](https://github.com/Swimlane/angular-systemjs-seed) by [amcdnl](https://github.com/amcdnl)
 * [SystemJS + Angular + React + ES6 Seed](https://github.com/lookfirst/systemjs-seed) by [Jon Stevens](https://github.com/lookfirst)
 * [SystemJS + Angular Material Start](https://github.com/lookfirst/systemjs-material-start) by [Jon Stevens](https://github.com/lookfirst)
 * [jspm Ember Playground](https://github.com/OrKoN/jspm-ember-playground)
@@ -36,6 +37,7 @@
 * [jspm-linker](https://github.com/NervosaX/jspm-linker) - Helper CLI for managing multiple linked jspm modules
 * [sass-jspm-importer](https://github.com/idcware/node-sass-jspm-importer) - Sass importer implementing jspm's module resolution
 * [ESDoc Plugin jspm](https://www.npmjs.com/package/esdoc-plugin-jspm) - ES Doc plugin for documenting jspm projects
+* [systemjs-route-bundler](https://github.com/Swimlane/systemjs-route-bundler) - Magical code to split your SystemJS project into bundles based on singple-page application top level routes by [amcdnl](https://github.com/amcdnl)
 
 ## Registries
 
