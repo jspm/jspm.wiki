@@ -43,6 +43,7 @@
 
 * [jspm-git](https://github.com/Orbs/jspm-git) - Generic registry for Git repositories
 * [jspm-p4](https://github.com/unional/jspm-p4) - Registry for Perforce
+* [jspm-fs](https://github.com/peta/jspm-fs) - Registry for your local filesystem (plain files/folders)
 
 ## Plugins
 
