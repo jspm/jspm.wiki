@@ -2,15 +2,7 @@ Help with the jspm project is incredibly welcome.
 
 ### Contributions
 
-We run a Waffle board at https://waffle.io/jspm/jspm-cli, which has three columns for the main labels we use on GitHub:
-
-* Documentation
-* Features
-* Bugs
-
-**If you are interested in contributing to one of these, please post a comment on the relevant issue before starting work or sending a PR. It is important to ensure that effort isn't wasted and that the implementation details are clear first.**
-
-We'll then mark the issue as in progress and that the task is assigned to you. If you then stop working on the issue, please let us know so we can unassign the issue.
+**If you are interested in contributing a minor correction or compatibility bug fix, feel free to send a direct PR. For any larger features, please post a comment or create a relevant issue before starting work or sending a PR. It is important that the implementation details are clear and agreed first where necessary to ensure that effort isn't wasted.**
 
 ### Configuring jspm for Development
 
