@@ -1,7 +1,7 @@
 > Feel free to add projects to this page
 
 ## Development Workflow Tools
-* [Tern plugin](https://github.com/oligot/tern-jspm)
+* [jspm Tern plugin](https://github.com/oligot/tern-jspm) allowing code editor support by @oligot
 * [jspm server](https://github.com/geelen/jspm-server) live reloading dev server by @geelen
 * [jspm dev builder](https://github.com/jackfranklin/jspm-dev-builder) incremental builder by @jackfranklin
 * [jspm hot reloader](https://github.com/capaj/jspm-hot-reloader) by @capaj
