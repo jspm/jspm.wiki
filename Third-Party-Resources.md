@@ -25,6 +25,7 @@
 * [SystemJS + Angular + React + ES6 Seed](https://github.com/lookfirst/systemjs-seed) by [Jon Stevens](https://github.com/lookfirst)
 * [SystemJS + Angular Material Start](https://github.com/lookfirst/systemjs-material-start) by [Jon Stevens](https://github.com/lookfirst)
 * [jspm Ember Playground](https://github.com/OrKoN/jspm-ember-playground)
+* [React, TypeScript, JSPM starter-kit](https://github.com/piotrwitek/react-ts-jspm-starter-kit) - Unopinionated starter kit to build modular web apps with React & TypeScript powered by JSPM/SystemJS 0.17.X (ES2016, hot-reload, browser-sync, bundle for prod scripts) by [piotrwitek](https://github.com/piotrwitek)
 
 ## Test Integration
 
