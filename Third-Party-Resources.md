@@ -1,6 +1,7 @@
 > Feel free to add projects to this page
 
 ## Development Workflow Tools
+* [karma-jspm](https://github.com/UIUXEngineering/karma-jspm)
 * [jspm trace](https://gist.github.com/adamburgess/b96fa38237408cdcc087d7e6b2a70d3c) by @adamburgess
 * [jspm Tern plugin](https://github.com/oligot/tern-jspm) allowing code editor support by @oligot
 * [jspm server](https://github.com/geelen/jspm-server) live reloading dev server by @geelen
